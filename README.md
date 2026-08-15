@@ -28,6 +28,9 @@ Tormenta/
 │   ├── 11-glosario.md             términos, nombres propios, ortografía canónica
 │   ├── 12-cronologia.md           línea de tiempo maestra
 │   └── 13-decisiones-abiertas.md  ⚠️ lo que AÚN NO está decidido
+├── docs/                      ← el proceso: flujo de trabajo, estados, sesiones, recursos
+├── sesiones/                  ← talleres con ejercicios para ir decidiendo la historia
+│   └── NN-tema/                   guia.md (yo) · taller.md (tú) · cierre.md (los dos)
 ├── libros/                    ← un directorio por libro
 │   └── libro-01-nubes-negras/
 │       ├── sinopsis.md
