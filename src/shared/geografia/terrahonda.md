@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Terrahonda — el mundo de los Cuatro Reyes
 
 > Nombre provisional del continente/mundo conocido. Alternativas en el bloque A de
@@ -55,7 +60,7 @@ miran hacia arriba.
   brujas, aunque ya nadie sabe leerlo.
 - **Los Gremios de Río** — controlan el transporte; les da igual quién gane.
 - **Las mudas** — mujeres sin voz que aparecen en todos los mercados de los cuatro reinos.
-  Nadie las mira. Ver `05-las-brujas-y-el-silencio.md`.
+  Nadie las mira. Ver `src/shared/magia/las-brujas-y-el-silencio.md`.
 - **Los mercenarios de la Cuerda** — compañías libres. Uno de los protagonistas
   "de agua" probablemente sale de aquí.
 

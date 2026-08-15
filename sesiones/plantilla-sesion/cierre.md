@@ -22,7 +22,7 @@ estado: 👀 en revision
 
 ## Lo que quedó abierto
 
-<!-- Preguntas nuevas que aparecieron. Van a biblia/13-decisiones-abiertas.md. -->
+<!-- Preguntas nuevas que aparecieron. Van a docs/decisiones-abiertas.md. -->
 
 ## Consecuencias
 
@@ -31,10 +31,10 @@ estado: 👀 en revision
 
 ## Checklist de cierre
 
-- [ ] Trasladado a `biblia/`, con `estado: canon` y fecha en `revisado:`
-- [ ] Tachado en `biblia/13-decisiones-abiertas.md` y movido a *Respondidas*
-- [ ] Términos nuevos añadidos a `biblia/11-glosario.md`
+- [ ] Trasladado a `src/`, con `estado: canon` y fecha en `revisado:`
+- [ ] Tachado en `docs/decisiones-abiertas.md` y movido a *Respondidas*
+- [ ] Términos nuevos añadidos a `src/shared/glosario.md`
 - [ ] Descartes anotados con su motivo en `notas/descartes.md`
-- [ ] Fichas de personaje actualizadas en `personajes/`
+- [ ] Fichas de personaje actualizadas en `src/shared/personajes/`
 - [ ] Estado actualizado en `sesiones/README.md`
 - [ ] PR mergeado a `main`

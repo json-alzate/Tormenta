@@ -1,9 +1,11 @@
 # docs/ — cómo se trabaja este proyecto
 
-Documentación del *proceso*, no de la historia. La historia vive en `biblia/`.
+Documentación del *proceso*, no de la historia. La historia vive en `src/`.
 
 | Documento | Para qué |
 |---|---|
+| [arquitectura.md](arquitectura.md) | el mapa del repo: dónde va cada cosa y por qué |
+| [decisiones-abiertas.md](decisiones-abiertas.md) | ⚠️ el backlog: lo que aún no está decidido |
 | [flujo-de-trabajo.md](flujo-de-trabajo.md) | ramas, PRs, commits. Los tres ambientes: cocina → revisión → canon |
 | [estados-y-canon.md](estados-y-canon.md) | qué es canon y qué no; el `estado:` de cada archivo; cómo se asciende algo a canon |
 | [anatomia-de-una-sesion.md](anatomia-de-una-sesion.md) | cómo funciona una sesión de trabajo y cómo iteramos los dos |

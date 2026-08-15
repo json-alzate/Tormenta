@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # La Deuda y el siglo XX
 
 > **Archivo delicado.** Aquí la novela toca la historia real: las guerras mundiales y el

@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Cronología maestra
 
 > Se cuenta hacia atrás desde el **año 0 = comienzo del libro 1**. Todo en crecidas (años).

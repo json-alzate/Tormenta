@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Libro 1 — NUBES NEGRAS
 
 > El estadio de la tormenta: la carga eléctrica. Todavía no ha caído una gota y ya no se

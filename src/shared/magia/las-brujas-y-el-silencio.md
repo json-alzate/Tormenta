@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Las Brujas y el Silencio
 
 ## El principio
@@ -65,7 +70,7 @@ No son un aquelarre unido. Tres corrientes, en guerra entre sí desde hace gener
 
 **Los capítulos de brujas van en primera persona y en presente**, como una cámara subjetiva
 de videojuego: solo lo que el personaje ve, oye y piensa, sin nombre propio en la cabecera
-hasta que se revele. Detalles en `09-voces-y-pov.md`.
+hasta que se revele. Detalles en `src/core/voces-y-pov.md`.
 
 Es la elección formal perfecta para ellas: **una narradora que no puede hablar solo puede
 hablarle al lector.** El lector es su única voz. Cuando por fin habla en voz alta —si

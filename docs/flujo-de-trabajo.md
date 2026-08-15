@@ -43,8 +43,8 @@ main                          📕 canon
 4. abres el PR                             → 👀 empieza la revisión
 5. lo discutimos aquí, iteras en la rama   → 👀 (esto puede dar varias vueltas)
 6. escribes cierre.md: qué quedó y qué no  → 👀
-7. llevas lo aprobado a biblia/ y tachas
-   lo respondido en 13-decisiones-abiertas → 👀 último commit del PR
+7. llevas lo aprobado a src/ y tachas
+   lo respondido en docs/decisiones-abiertas → 👀 último commit del PR
 8. merge a main                            → 📕 ya es canon
 9. lo descartado, a notas/descartes.md     → 🗑️
 ```

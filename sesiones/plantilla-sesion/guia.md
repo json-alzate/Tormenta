@@ -1,7 +1,7 @@
 ---
 sesion: NN
 tema:
-bloque: (referencia a biblia/13-decisiones-abiertas.md)
+bloque: (referencia a docs/decisiones-abiertas.md)
 duracion estimada: 90 min
 ---
 

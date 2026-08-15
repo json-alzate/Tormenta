@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Reglas y Costes — el contrato con el lector
 
 > Una magia sin límites es un deus ex machina con buena prensa. Aquí, todo poder tiene

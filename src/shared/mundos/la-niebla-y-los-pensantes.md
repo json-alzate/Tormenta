@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # La Niebla y los Pensantes
 
 > «Los Aleros pelean con las manos. Los Pensantes no tienen manos.»
