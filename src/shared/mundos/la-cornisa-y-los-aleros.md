@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Los Aleros — las criaturas de las alturas
 
 > Mezcla de **gárgola** y **tortuga**: caparazón, cuello largo y retráctil, cuatro dedos,

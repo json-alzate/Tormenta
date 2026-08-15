@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Glosario y ortografía canónica
 
 > Regla: si una palabra está aquí, se escribe **siempre así**. Si aparece una nueva al

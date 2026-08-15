@@ -1,6 +1,11 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Personajes
 
-Una ficha por personaje, copiando `plantillas/plantilla-personaje.md`.
+Una ficha por personaje, copiando `src/models/personaje.md`.
 Nombre de archivo en minúsculas y con guiones: `aurelio-vantre.md`.
 
 ## Índice

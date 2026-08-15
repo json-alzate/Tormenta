@@ -73,7 +73,7 @@ en el mismo continente.
    no la obra, y tiene el defecto de que se siente productiva sin serlo. A partir de la
    sesión 4: **ninguna sesión de mundo sin una de manuscrito**.
 3. **Cuando un personaje no encaja en la trama, se cambia la trama.** El carácter es lo
-   fijo. Ver la regla de escritura al final de `biblia/01-los-cuatro-reyes.md`.
+   fijo. Ver la regla de escritura al final de `src/shared/personajes/los-cuatro-reyes.md`.
 4. **Un commit = una decisión cerrada**, no un guardado por tiempo. El historial de git es
    la bitácora de cómo se fue aterrizando la idea, y en este proyecto eso vale tanto como
    los archivos.

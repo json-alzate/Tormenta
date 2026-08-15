@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Escaleta — Libro 1: Nubes Negras
 
 > Un capítulo por fila. Se llena de a poco. `estado`: idea / esbozado / escrito / revisado.

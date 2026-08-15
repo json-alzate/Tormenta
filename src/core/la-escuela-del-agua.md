@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # La Escuela del Agua — la filosofía de los protagonistas
 
 > Los reyes son jugadores: tienen **estilo**, y el estilo es una jaula. Los héroes de esta

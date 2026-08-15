@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Voces y POV — quién narra y cómo
 
 ## Estructura general (modelo Canción de Hielo y Fuego)

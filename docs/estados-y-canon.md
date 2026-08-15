@@ -10,7 +10,7 @@ Esa es toda la utilidad del sistema: **saber sobre qué se puede construir.**
 
 ## El `estado:` de cada archivo
 
-Todo archivo de `biblia/` y de `libros/` lleva un `estado` al principio, en frontmatter:
+Todo archivo de `src/` lleva un `estado` al principio, en frontmatter:
 
 ```yaml
 ---
@@ -38,15 +38,15 @@ de las sagas largas: cambiar un dato en el libro 4 que ya estaba escrito en el l
 | Marca | Significado |
 |---|---|
 | ⚠️ | dato provisional dentro de un archivo que por lo demás es canon |
-| **negrita en una pregunta** | decisión pendiente; debería tener entrada en `13-decisiones-abiertas.md` |
+| **negrita en una pregunta** | decisión pendiente; debería tener entrada en `docs/decisiones-abiertas.md` |
 | `<!-- comentario -->` | nota de trabajo que no forma parte del contenido |
 
 ## Cómo asciende algo a canon
 
 1. Sale de una sesión, de un PR de `mundo/`, o de escribir un capítulo y descubrirlo.
-2. Se escribe **en su archivo de la biblia** (no en el taller, no en las notas).
+2. Se escribe **en su archivo de `src/`** (no en el taller, no en las notas).
 3. Se le pone `estado: canon` y la fecha en `revisado:`.
-4. Se tacha la pregunta correspondiente en `biblia/13-decisiones-abiertas.md` y se mueve a
+4. Se tacha la pregunta correspondiente en `docs/decisiones-abiertas.md` y se mueve a
    la sección *Respondidas*, con la fecha.
 5. Se añade al glosario si trae términos o nombres nuevos.
 6. Merge a `main`.
@@ -68,6 +68,6 @@ un fallo del sistema; el sistema existe precisamente para que cambiarlo no rompa
 
 ## Lo que nunca se toca sin una discusión aparte
 
-- La regla innegociable de `biblia/06-la-deuda-y-el-siglo-xx.md`.
-- Las reglas y costes de `biblia/08-reglas-y-costes.md` una vez sembrados en el manuscrito.
+- La regla innegociable de `src/core/linea-roja-siglo-xx.md`.
+- Las reglas y costes de `src/core/reglas-y-costes.md` una vez sembrados en el manuscrito.
 - El final de la saga, cuando exista.

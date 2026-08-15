@@ -45,8 +45,8 @@ trabajo así:
   llevada más lejos, o al revés, o quitándole lo obvio.
 - Si algo está bien, te lo digo y seguimos. No todo tiene que dar vueltas.
 
-**5. Cierre.** Llenamos `cierre.md`, trasladas lo aprobado a `biblia/`, tachas lo
-respondido en `13-decisiones-abiertas.md`, y mergeas. Recién ahí es canon.
+**5. Cierre.** Llenamos `cierre.md`, trasladas lo aprobado a `src/`, tachas lo
+respondido en `docs/decisiones-abiertas.md`, y mergeas. Recién ahí es canon.
 
 ## Duración y expectativa
 
@@ -71,7 +71,7 @@ Dímelo y cambio de herramienta, en este orden:
 3. **Escribir la escena en vez de la definición.** Si no sabes qué quiere un personaje,
    escribe tres párrafos en los que discute con alguien. Ahí sale.
 4. **Dejarlo abierto y seguir.** No todo tiene que decidirse ahora. Lo que se puede
-   posponer, se pospone —y se anota en `13-decisiones-abiertas.md`.
+   posponer, se pospone —y se anota en `docs/decisiones-abiertas.md`.
 
 ## Cómo pedirme cosas entre sesiones
 

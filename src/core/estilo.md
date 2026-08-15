@@ -1,3 +1,8 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Estilo — la mezcla
 
 La receta: **Martin da la estructura, García Márquez da la prosa y el mundo, King da la

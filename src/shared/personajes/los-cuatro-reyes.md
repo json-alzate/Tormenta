@@ -1,10 +1,15 @@
+---
+estado: propuesta
+revisado: 2026-08-14
+---
+
 # Los Cuatro Reyes
 
 > El ajedrez no es la mecánica de la trama: es el **temperamento** de cada rey. Nadie
 > juega ajedrez en escena (o casi nadie). Se nota en cómo hacen la guerra, cómo aman,
 > cómo pierden y qué consideran una victoria.
 
-Todos los nombres son **provisionales**. Ver `13-decisiones-abiertas.md`, bloque A.
+Todos los nombres son **provisionales**. Ver `docs/decisiones-abiertas.md`, bloque A.
 
 ---
 
