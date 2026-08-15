@@ -12,6 +12,7 @@ una deuda que empezó hace siglos y que el siglo XX terminó de cobrar.
 ```
 Tormenta/
 ├── README.md                  ← este archivo (mapa + reglas de trabajo)
+├── METODO.md                  ← cómo se aborda la saga y en qué orden. Leer antes de empezar
 ├── biblia/                    ← la "verdad" del mundo. Se consulta antes de escribir.
 │   ├── 00-premisa.md              premisa, promesa al lector, tono
 │   ├── 01-los-cuatro-reyes.md     los reyes y su ADN ajedrecístico
@@ -54,8 +55,8 @@ Tormenta/
 
 - Fase: **construcción de mundo**. No se escribe manuscrito definitivo todavía.
 - Libro 1 (*Nubes Negras*): esqueleto en `libros/libro-01-nubes-negras/`.
-- Siguiente paso sugerido: responder el bloque A de `biblia/13-decisiones-abiertas.md`
-  (los cuatro reyes: qué quiere cada uno). Sin eso no hay guerra, hay ruido.
+- **Siguiente paso: el bloque A.3** — el deseo de cada rey, una frase cada uno. Sin eso
+  no hay guerra, hay ruido. El orden completo de trabajo está en `METODO.md`.
 
 ## Títulos de la saga (candidatos)
 
