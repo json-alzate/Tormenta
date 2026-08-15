@@ -22,7 +22,7 @@ tocan), quién muere al final del libro 1, y la mitad del reparto de POV.
 
 ## Antes de empezar
 
-- [ ] Releer `biblia/01-los-cuatro-reyes.md` — es la propuesta de partida, **no es canon**.
+- [ ] Releer `src/shared/personajes/los-cuatro-reyes.md` — es la propuesta de partida, **no es canon**.
       Puedes contradecirla entera.
 - [ ] Leer el test de los tres requisitos en `METODO.md`.
 - [ ] Bloque de 90 minutos sin interrupciones. Papel, si eres de papel.
