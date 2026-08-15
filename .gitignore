@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporales de escritura
+*.bak
+*.tmp
+~$*.docx
+~$*.odt
+
+# Exportaciones generadas (el manuscrito fuente es el .md)
+/export/
+*.epub
+*.pdf
+*.docx
