@@ -16,7 +16,7 @@ NN-tema/
 |---|---|---|---|---|---|
 | 01 | [Los deseos](01-los-deseos/guia.md) | ¿Qué quiere cada rey, y por qué le duele? | A.3 | `sesion/01-los-deseos` | 🔥 abierta |
 | 02 | El final | ¿Dónde termina la saga, en una frase? | D.3 | — | pendiente |
-| 03 | El detonante | ¿Qué rompe la tregua en el capítulo 1? | A.4 | — | pendiente |
+| 03 | El detonante | ¿Qué rompe la paz? (cerrada: la Noche del Estruendo) | A.4 | — | pendiente |
 | 04 | *(escritura)* | Capítulo 1 de Vantre | — | — | pendiente |
 | 05 | Los nombres | ¿Se quedan Terrahonda, Vantre, Duarte, Candela? | A.1 | — | pendiente |
 | 06 | El cuarto rey | ¿Quién es el Capablanca? | A.2 | — | pendiente |

@@ -28,9 +28,12 @@ que ve, oye y toca, **ahora**. Nada de resúmenes, nada de "tres días después"
 cortas. El cuerpo siempre presente: las manos entran en cuadro.
 
 Reglas duras de esta voz:
-- **Nunca se nombra a sí misma.** No sabemos quién es hasta que otro la nombre en voz alta.
-- **No puede hablar.** Ningún diálogo suyo. Lo que quiere decir aparece como pensamiento,
-  y el contraste entre lo que piensa y lo que puede hacer es el motor de toda la escena.
+- **Nunca se nombra a sí misma.** No sabemos quién es hasta que otro la nombre en voz alta
+  (Otón la grita en el cap. 17; se lo dice a la cara en el 19).
+- **Antes de la Noche susurra y dialoga** (caps. 2, 6, 9, 12, 17: título LA LECTORA).
+  **Desde el cap. 19 no puede hablar** (título EULALIA): ningún diálogo suyo; lo que quiere
+  decir aparece como pensamiento, y el contraste entre lo que piensa y lo que puede hacer es el
+  motor de la escena. Escribe (poder nuevo) y habla con los dedos.
 - Se le oculta al lector todo lo que ella no mira. Si no gira la cabeza, no lo sabemos.
 - Presente + primera persona = **claustrofobia y urgencia**. Es la voz del terror (King).
 

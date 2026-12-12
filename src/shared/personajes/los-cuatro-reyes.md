@@ -1,6 +1,6 @@
 ---
 estado: propuesta
-revisado: 2026-08-14
+revisado: 2026-10-22 (frente F/G: informe 01)
 ---
 
 # Los Cuatro Reyes
@@ -13,14 +13,14 @@ Todos los nombres son **provisionales**. Ver `docs/decisiones-abiertas.md`, bloq
 
 ---
 
-## 1. Aurelio Vantre, el Martillo — Reino de **Herrumbre** (norte, hierro y lluvia)
+## 1. Aurelio Vantre, el Martillo — Sentado del Norte, **Herrumbre** (hierro y lluvia; rey desde la crecida 6)
 
 **Modelo: Kasparov.** Iniciativa perpetua. Presión, presión, presión. Prefiere una
 posición peligrosa a una posición cómoda. Trabaja más que nadie, estudia a sus enemigos
 hasta el detalle humillante, y los odia personalmente porque para él la partida es moral:
 el que juega mal *merece* perder.
 
-- **Cómo hace la guerra**: nunca acampa, nunca consolida. Ataca en invierno. Cambia tres
+- **Cómo hace la guerra**: nunca acampa, nunca consolida. Ataca en el agua (los del Páramo la llaman «invierno»), cuando nadie pelea. Cambia tres
   regimientos por un vado. Sus generales lo adoran y se mueren jóvenes.
 - **Debilidad**: no sabe qué hacer con una posición igualada. La paz lo enferma
   literalmente —le dan fiebres cuando no hay frente abierto.
@@ -59,7 +59,7 @@ El caos no lo asusta: es su casa.
   dura desde antes de que nadie recuerde.
 - **Frase**: «Dales lo que quieren. Nadie mira las manos del que regala.»
 
-## 4. ¿? — **La Mansa** (llanura del sur, ganado, ríos lentos)
+## 4. Leocadia Arce, la Mansa — Sentada del **Sur** (llanura, ganado, ríos lentos; se corona sola en la crecida 7)
 
 **Modelo: Capablanca.** Naturalidad insultante. No estudia. No se esfuerza. Ve la
 posición correcta como quien ve que está lloviendo. Juega para el final de la partida:
@@ -69,24 +69,26 @@ después ya no tienes rey.
 - **Cómo hace la guerra**: casi no la hace. Casa, hereda, compra, espera. Al final del
   libro 3 tiene el doble de territorio sin haber dado una batalla campal.
 - **Debilidad**: la falta de hambre. Nunca ha querido nada con desesperación, y no
-  entiende a los que sí. Eso lo hace ciego a lo único que importa en esta saga.
-- **Decisión pendiente**: ¿es una reina niña? ¿un rey viejo y perezoso? Ver bloque A.
+  entiende a los que sí. Eso lo hace ciega a lo único que importa en esta saga.
+- **Identidad (cerrada):** Hacendada que **heredó** la Silla de su madre, Doña Casilda, a los
+  19 — no la conquistó. Sabe del consejo desde los 12. Nunca tuvo que pelear por su puesto; de ahí nace su falta de hambre.
 - **Frase**: «Ustedes juegan a la guerra. Yo espero a que se acabe.»
 
 ---
 
-## El quinto: **Otón Grieta**, el Rey sin Trono
+## El quinto: **Otón Grieta**, el Rey sin Mesa (así lo llama la saga cuando cae)
 
-**Modelo: Fischer.** No es uno de los cuatro. Es el que debería serlo: el heredero
-legítimo, genio absoluto, paranoico, imposible de tratar, exiliado o auto-exiliado.
+**Modelo: Fischer.** No es uno de los cuatro. Es el que debería serlo: hijo del Cabecera
+Eustaquio (el cargo se elige, pero seis Cabeceras seguidos fueron Grieta), genio absoluto, paranoico, imposible de tratar, exiliado o auto-exiliado.
 Ve conspiraciones en todas partes —y en esta novela **tiene razón**, porque efectivamente
-hay alguien moviendo el tablero desde fuera.
+hay alguien moviendo las piezas desde fuera: las comadres.
 
 Es la bisagra entre el mundo político y el mundo fantástico: el primero que entiende que
 la partida no la juegan los cuatro reyes. Probablemente el primer o segundo personaje
 que se **encarama**.
 
-> Función narrativa: el lector debe creer que está loco durante todo el libro 1.
+> Función narrativa (corregida, informe 02): **ironía dramática**. El lector sabe desde el cap. 2
+> que no está loco; Otón no sabe en quién confiar.
 
 ---
 
@@ -94,10 +96,10 @@ que se **encarama**.
 
 | Modelo | Rasgo | Posible uso |
 |---|---|---|
-| **Karpov** | asfixia lenta, quitarle el aire al rival | el heredero de Duarte, mejor que su padre |
-| **Lasker** | psicólogo puro: juega la jugada mala *para ti* | una consejera, la verdadera amenaza |
-| **Morphy** | romántico, brillante, se retira joven y enloquece | un hijo de Candela |
-| **Steinitz** | el dogmático que se cree en contacto con Dios | un sacerdote/inquisidor |
+| **Karpov** | asfixia lenta, quitarle el aire al rival | sin asignar (Néstor, el hijo de Duarte, es Morphy) |
+| **Lasker** | psicólogo puro: juega la jugada mala *para ti* | **Zenobia Salgado**, Madrina Mayor |
+| **Morphy** | romántico, brillante, se retira joven y enloquece | **Néstor Duarte**, hijo del Sordo; muere en Siete Cruces |
+| **Steinitz** | el dogmático que se cree en contacto con Dios | **el hermano Lázaro Quirós**, archivista de la Orden |
 | **Alekhine** | genio alcohólico que se vendió al ocupante | un traidor con talento |
 
 ---

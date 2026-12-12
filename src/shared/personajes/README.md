@@ -8,28 +8,30 @@ revisado: 2026-08-14
 Una ficha por personaje, copiando `src/models/personaje.md`.
 Nombre de archivo en minúsculas y con guiones: `aurelio-vantre.md`.
 
-## Índice
+## Índice (actualizado 2026-10-22, frente G; las palabras con `wc -w`)
 
-### Reyes y cortes
-- `aurelio-vantre.md` — Herrumbre. *Kasparov*: la iniciativa perpetua. **pendiente**
-- `ismael-duarte.md` — Los Vados. *Petrosian*: la profilaxis. **pendiente**
-- `baltasar-candela.md` — Puerto Candela. *Tal*: el sacrificio. **pendiente**
-- `la-mansa-????.md` — el cuarto rey. *Capablanca*. **sin identidad, bloque A.2**
-- `oton-grieta.md` — el rey sin trono. *Fischer*: el paranoico que tiene razón. **pendiente**
+### Los cuatro grandes
+- `aurelio-vantre.md` — Sentado del Norte, Herrumbre. *Kasparov*: la iniciativa perpetua. (1.124)
+- `ismael-duarte.md` — Maestre de Aguas, los Vados. *Petrosian*: la profilaxis. (1.194)
+- `baltasar-candela.md` — Almirante-Cónsul, la Costa. *Tal*: el sacrificio. (1.215)
+- `leocadia-arce.md` — la Mansa, Sentada del Sur. *Capablanca*. (1.247)
+- `los-cuatro-reyes.md` — los cuatro juntos y los temperamentos en reserva. (1.000)
 
-### La escuela del agua
-- `el-maestro.md` — enseña a no tener estilo; muere en el libro 1. **sin nombre**
-- `el-discipulo.md` — protagonista; quiere tener estilo y le cuesta cuatro libros. **sin nombre**
-- `la-contrafigura.md` — misma formación, eligió ser jugador. **sin nombre**
+### Los demás POV y figuras del libro 1
+- `oton-grieta.md` — hijo del Cabecera, el Rey sin Mesa. *Fischer*. (1.318)
+- `eulalia.md` — la lectora; 1.ª persona presente; muda desde el cap. 19. (1.196)
+- `zenobia-salgado.md` — Madrina Mayor. *Lasker*. Nunca es POV. (1.102)
+- `nestor-duarte.md` — hijo del Sordo. *Morphy*. (1.032)
+- `victor-cornejo.md` — capitán de la Cuerda. *Korchnoi*. (902)
+- `hermanas-polder.md` — Susana, Soledad y Judit. *Polgar*. (1.478)
+- `casiano-berrio.md` — el centinela del prólogo. (888)
+- `reparto-menor.md` — Tovar, Lázaro, Ocampo, Rueda, Tulia, Ignacia y el resto. (1.945)
+- `correspondencias-ajedrecistas.md` — tabla de modelos (uso interno; nunca en el manuscrito). (1.292)
 
-### Brujas
-- `la-muda.md` — POV en 1ª persona presente; sin nombre hasta que otro la nombre. **pendiente**
+### Faltan
+- `genealogias.md` — árboles en texto (Grieta, Arce, Duarte, Candela, Vantre, Pólder, comadres). Falta versión gráfica en `assets/genealogias/`.
+- Fichas propias de Tovar, Lázaro, Ocampo, Rueda, Tulia e Ignacia si crecen fuera del reparto menor.
 
-### Cornisa
-- (aún ninguna; los Aleros entran con nombre propio en el libro 2)
-
-## Orden sugerido de trabajo
-
-Primero los cuatro reyes (bloque A.3: *qué quiere cada uno*), después el discípulo y
-el maestro, después la muda. Otón Grieta se puede dejar para el final: se define solo
-en cuanto los otros existan.
+### Descartado
+- ~~La escuela del agua (maestro, discípulo, contrafigura)~~ → `notas/descartado-la-escuela-del-agua.md`.
+- ~~`la-muda.md`~~ → es `eulalia.md`.

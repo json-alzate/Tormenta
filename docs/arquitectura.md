@@ -44,6 +44,7 @@ No → `shared/`.
 | una ficha de personaje | `src/shared/personajes/` (con `src/models/personaje.md`) |
 | una ciudad, un río, un reino | `src/shared/geografia/` |
 | algo de la Cornisa o de la Niebla | `src/shared/mundos/` |
+| una orden, una compañía, un gremio | `src/shared/facciones/` |
 | las brujas, el Pacto, la Deuda | `src/shared/magia/` |
 | una fecha | `src/shared/cronologia.md` |
 | un término o nombre propio nuevo | `src/shared/glosario.md` **siempre, el mismo día** |
@@ -76,9 +77,8 @@ sería reescribir, no ordenar.
 
 **Se parte cuando pase de ~200 líneas o cuando dos de sus partes empiecen a citarse por
 separado desde otros archivos.** Entonces: la criatura a `shared/criaturas/`, el lugar a
-`shared/geografia/`, el poder a `shared/magia/`. Lo mismo con `facciones/`, que se creará
-cuando la Orden del Trono Vacío tenga ficha propia en vez de un párrafo dentro de
-`geografia/terrahonda.md`.
+`shared/geografia/`, el poder a `shared/magia/`. Lo mismo pasó con `facciones/`: se creó (2026-10-23) cuando la Orden de la Mesa Puesta
+pidió ficha propia en vez de un párrafo dentro de `geografia/terrahonda.md`.
 
 Es la misma regla que con los módulos: no se extrae hasta que el peso lo justifique.
 

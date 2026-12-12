@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Terrahonda, Parte III del libro 1 (crecidas 2-4): los movimientos. Base: terrahonda-sillas.svg.
+     Frente E, 2026-10-23 (relevo 3). Rutas sacadas de guerras-de-la-sucesion.md §1-3, partes/03-el-vacio.md
+     y los resúmenes 10, 14, 19-24. Las posiciones del paso de la Mula Muerta, el Codo y El Totumo son
+     inventadas (no constan en la biblia): coherentes con el texto, no canon. Esquema de trabajo, no ilustración final. Fuentes:
+     src/shared/geografia/la-concordia.md, las-ocho-sillas.md, guerras-de-la-sucesion.md.
+     Mar al poniente y al sur; el delta de los Vados desemboca al sureste.
+     El borde blanco difuso es la niebla: Terrahonda está dentro y no lo sabe. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <filter id="bruma" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <pattern id="olas" width="24" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 8 Q6 2 12 8 T24 8" fill="none" stroke="#9fb3c2" stroke-width="1"/>
+    </pattern>
+    <pattern id="marisma" width="14" height="10" patternUnits="userSpaceOnUse">
+      <path d="M2 8 L4 3 M7 8 L7 2 M11 8 L10 3" stroke="#6f8a6a" stroke-width="0.8"/>
+    </pattern>
+    <marker id="flecha" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="context-stroke"/>
+    </marker>
+    <marker id="f-vantre" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8b2e16"/></marker>
+    <marker id="f-mudas" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3d4f80"/></marker>
+    <marker id="f-mesa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a0561a"/></marker>
+    <marker id="f-nestor" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f6f4f"/></marker>
+  </defs>
+
+  <!-- la Tapa: fondo gris, nunca azul -->
+  <rect width="1000" height="720" fill="#c9cdd0"/>
+  <!-- mar -->
+  <rect width="1000" height="720" fill="#aebfcc"/>
+  <rect width="1000" height="720" fill="url(#olas)" opacity="0.6"/>
+
+  <!-- tierra firme -->
+  <path d="M150 60 L420 30 L700 45 L900 70 L985 120 L990 470 L900 560 L800 600 L760 650 L700 640 L620 655 L520 640 L420 620 L300 600 L210 560 L170 500 L140 430 L120 360 L135 290 L160 220 L150 140 Z"
+        fill="#d8cfb4" stroke="#5c5442" stroke-width="2"/>
+
+  <!-- Sillas mayores y menores -->
+  <g stroke="#5c5442" stroke-width="1" stroke-dasharray="4 3" fill-opacity="0.85">
+    <!-- Norte / Herrumbre -->
+    <path d="M300 40 L560 36 L600 110 L560 190 L420 200 L330 170 Z" fill="#9a8478"/>
+    <!-- Páramo -->
+    <path d="M560 36 L760 55 L800 150 L740 240 L640 230 L600 110 Z" fill="#b9b39a"/>
+    <!-- Sal -->
+    <path d="M740 240 L800 150 L880 170 L890 330 L800 380 L700 350 L680 280 Z" fill="#ece8de"/>
+    <!-- Oriente -->
+    <path d="M760 55 L900 70 L985 120 L990 470 L900 520 L890 330 L880 170 L800 150 Z" fill="#cdbf8f"/>
+    <!-- Sierra Verde -->
+    <path d="M160 140 L300 40 L330 170 L310 260 L260 330 L180 330 L150 250 Z" fill="#8ea582"/>
+    <!-- Costa -->
+    <path d="M150 250 L180 330 L260 330 L270 420 L210 500 L170 500 L140 430 L120 360 L135 290 Z" fill="#d9a77a"/>
+    <!-- Cañada -->
+    <path d="M330 170 L420 200 L560 190 L640 230 L680 280 L600 360 L470 380 L380 350 L310 260 Z" fill="#e3cf83"/>
+    <!-- Los Vados -->
+    <path d="M600 360 L680 280 L700 350 L800 380 L820 480 L780 560 L740 600 L660 560 L620 470 L560 420 Z" fill="#a9bba7"/>
+    <!-- Sur (los Arce) -->
+    <path d="M260 330 L310 260 L380 350 L470 380 L460 480 L420 560 L300 600 L210 560 L210 500 L270 420 Z" fill="#c6c27a"/>
+    <!-- Dehesa -->
+    <path d="M470 380 L560 420 L620 470 L600 540 L520 560 L460 480 Z" fill="#7f9668"/>
+    <!-- Cuenca -->
+    <path d="M420 560 L460 480 L520 560 L600 540 L660 560 L700 640 L620 655 L520 640 L420 620 Z" fill="#9fae95"/>
+    <path d="M420 560 L460 480 L520 560 L600 540 L660 560 L700 640 L620 655 L520 640 L420 620 Z" fill="url(#marisma)"/>
+  </g>
+
+  <!-- Isla: archipiélago frente a la Costa -->
+  <g fill="#d9a77a" stroke="#5c5442" stroke-width="1">
+    <ellipse cx="70" cy="360" rx="16" ry="9"/>
+    <ellipse cx="50" cy="400" rx="12" ry="7"/>
+    <ellipse cx="85" cy="430" rx="20" ry="10"/>
+    <ellipse cx="45" cy="460" rx="9" ry="6"/>
+    <ellipse cx="78" cy="490" rx="14" ry="8"/>
+    <ellipse cx="40" cy="520" rx="8" ry="5"/>
+    <ellipse cx="95" cy="330" rx="7" ry="4"/>
+    <ellipse cx="25" cy="430" rx="6" ry="4"/>
+    <ellipse cx="60" cy="545" rx="7" ry="4"/>
+  </g>
+
+  <!-- ríos: bajan de la sierra y del norte, cruzan Cañada y abren el delta -->
+  <g fill="none" stroke="#5d7f97" stroke-linecap="round">
+    <path d="M430 190 C450 260 520 300 590 350 C640 390 680 430 700 480 C715 520 735 560 750 610" stroke-width="3"/>
+    <path d="M620 220 C640 280 650 320 640 360" stroke-width="2"/>
+    <path d="M330 300 C380 340 470 360 560 400 C600 420 640 450 670 500" stroke-width="2"/>
+    <!-- brazos del delta -->
+    <path d="M700 480 C690 540 680 590 690 640" stroke-width="1.5"/>
+    <path d="M700 480 C740 520 770 560 790 600" stroke-width="1.5"/>
+    <path d="M720 520 C730 570 720 610 730 645" stroke-width="1.2"/>
+    <!-- ríos lentos del Sur -->
+    <path d="M300 420 C320 480 300 540 270 590" stroke-width="1.5"/>
+  </g>
+
+  <!-- relieve: el norte y los Tres Hermanos -->
+  <g fill="none" stroke="#4a3f36" stroke-width="1.4">
+    <path d="M360 120 l10 -18 l10 18 M390 110 l12 -22 l12 22 M430 125 l9 -16 l9 16 M470 100 l12 -22 l12 22 M510 130 l9 -16 l9 16"/>
+    <path d="M590 95 l11 -20 l11 20 M612 92 l13 -24 l13 24 M638 96 l11 -20 l11 20"/>
+    <path d="M200 200 l8 -14 l8 14 M230 170 l8 -14 l8 14 M250 230 l8 -14 l8 14"/>
+  </g>
+
+  <!-- capitales y lugares -->
+  <g font-size="12" fill="#2e2a22">
+    <!-- la Ciudad Alta, sede de la Mesa -->
+    <g transform="translate(330 250)">
+      <circle r="9" fill="#2e2a22"/><circle r="4" fill="#d8cfb4"/>
+      <text x="14" y="-6" font-size="15" font-weight="bold">la Ciudad Alta</text>
+      <text x="14" y="9" font-size="10" font-style="italic">sede de la Mesa · riscos y gárgolas</text>
+    </g>
+    <g fill="#2e2a22">
+      <circle cx="450" cy="120" r="5"/><text x="460" y="145">Yunque</text>
+      <circle cx="680" cy="150" r="4"/><text x="606" y="150">Los Frailes</text>
+      <circle cx="790" cy="300" r="4"/><text x="760" y="320">Las Pailas</text>
+      <circle cx="915" cy="420" r="4"/><text x="880" y="440">La Posta</text>
+      <circle cx="240" cy="290" r="4"/><text x="185" y="312">Tostadero</text>
+      <circle cx="165" cy="440" r="6"/><text x="176" y="444" font-weight="bold">Puerto Candela</text>
+      <circle cx="85" cy="430" r="3"/><text x="40" y="415" font-size="10">Varadero</text>
+      <circle cx="500" cy="300" r="4"/><text x="508" y="296">La Era</text>
+      <circle cx="700" cy="450" r="5"/><text x="712" y="448" font-weight="bold">Vado Quieto</text>
+      <circle cx="340" cy="510" r="5"/><text x="300" y="530">la hacienda de los Arce</text>
+      <circle cx="540" cy="490" r="4"/><text x="548" y="498">Montehueco</text>
+      <circle cx="560" cy="605" r="4"/><text x="530" y="625">Hollín</text>
+    </g>
+  </g>
+
+  <!-- nombres de las Sillas -->
+  <g font-size="13" fill="#3b352b" font-variant="small-caps" letter-spacing="1.5" opacity="0.9">
+    <text x="380" y="80">Herrumbre · el Norte</text>
+    <text x="640" y="70">Páramo</text>
+    <text x="805" y="262" font-size="12">Sal</text>
+    <text x="958" y="140" font-size="12" transform="rotate(90 958 140)">Oriente · la marca</text>
+    <text x="170" y="185" font-size="12">Sierra Verde</text>
+    <text x="150" y="380" font-size="12">la Costa</text>
+    <text x="440" y="352">Cañada</text>
+    <text x="640" y="410">los Vados</text>
+    <text x="300" y="400">el Sur</text>
+    <text x="490" y="440" font-size="12">Dehesa</text>
+    <text x="440" y="590" font-size="12">Cuenca</text>
+    <text x="22" y="575" font-size="12">Isla</text>
+  </g>
+
+  <!-- lugares del libro 1 -->
+  <g font-size="10.5" fill="#6b1f1a">
+    <g transform="translate(615 140)"><path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#6b1f1a" stroke-width="2"/></g>
+    <text x="560" y="128">paso de los Tres Hermanos</text>
+    <g transform="translate(720 210)"><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#6b1f1a" stroke-width="2"/></g>
+    <text x="728" y="206">Pozoseco (c4)</text>
+    <g transform="translate(600 375)"><path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#6b1f1a" stroke-width="2"/></g>
+    <text x="520" y="368">Aguas Muertas (c3)</text>
+    <rect x="712" y="512" width="10" height="6" fill="#6b1f1a"/>
+    <text x="728" y="520">compuerta de las Tres Marías</text>
+    <g transform="translate(745 585)"><path d="M-6 -6 L6 6 M6 -6 L-6 6" stroke="#6b1f1a" stroke-width="2"/></g>
+    <text x="755" y="590">Valle de las Siete Cruces (c8)</text>
+    <text x="745" y="668" font-style="italic">boca del delta</text>
+  </g>
+
+  <!-- PARTE III: movimientos -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Néstor, c2: goleta del correo hasta la boca del delta y barca río arriba a Vado Quieto (cap. 14) -->
+    <path d="M160 448 C120 500 150 575 230 615 C330 660 520 690 700 680 C735 676 745 660 740 640 C730 590 715 520 703 458"
+          stroke="#2f6f4f" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#f-nestor)"/>
+    <!-- la Mesa, c3: carro de 48 bueyes al río, barcaza, nao La Remedios por la costa; cuarenta días -->
+    <path d="M330 262 L336 305" stroke="#a0561a" stroke-width="3" stroke-dasharray="1 5"/>
+    <path d="M336 305 C380 340 470 360 560 400 C600 420 640 450 670 500 C690 560 700 620 712 660"
+          stroke="#a0561a" stroke-width="2.4" stroke-dasharray="9 5"/>
+    <path d="M712 664 C640 700 470 690 330 668 C240 652 150 600 118 520 C108 485 125 458 152 446"
+          stroke="#a0561a" stroke-width="2.4" stroke-dasharray="9 5" marker-end="url(#f-mesa)"/>
+    <!-- las mudas, c2-c4: de la cerería de los Plateros por el camino del sur a El Totumo y la hacienda (caps. 19, 24) -->
+    <path d="M326 266 C312 320 300 380 312 440 C318 470 326 490 336 503"
+          stroke="#3d4f80" stroke-width="2.4" stroke-dasharray="3 3" marker-end="url(#f-mudas)"/>
+    <!-- Vantre, c4: señuelo de 400 en los Tres Hermanos; 6.600 por la Mula Muerta, el Codo, Pozoseco, Los Frailes (cap. 22) -->
+    <path d="M458 116 C500 125 560 132 606 138" stroke="#8b2e16" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#f-vantre)"/>
+    <path d="M455 112 C490 80 530 62 562 60 C590 60 610 66 622 74 C660 100 700 130 716 196"
+          stroke="#8b2e16" stroke-width="3" marker-end="url(#f-vantre)"/>
+    <path d="M714 210 C705 190 692 172 684 158" stroke="#8b2e16" stroke-width="3" marker-end="url(#f-vantre)"/>
+  </g>
+  <g font-size="10" fill="#2e2a22">
+    <g transform="translate(562 60)"><path d="M-5 0 L0 -7 L5 0 Z" fill="#4a3f36"/></g>
+    <text x="500" y="52">paso de la Mula Muerta</text>
+    <g transform="translate(622 74)"><path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#8b2e16" stroke-width="2"/></g>
+    <text x="636" y="114" fill="#8b2e16">el Codo: alud, día 11</text>
+    <text x="596" y="166" fill="#8b2e16">rendida el día 19</text>
+    <text x="740" y="222" fill="#8b2e16">granero quemado</text>
+    <text x="470" y="106" fill="#8b2e16" font-style="italic">señuelo: 400 a pico</text>
+    <circle cx="316" cy="462" r="3.5" fill="#3d4f80"/>
+    <text x="228" y="466" fill="#3d4f80">El Totumo (c4)</text>
+    <text x="206" y="356" fill="#3d4f80" font-style="italic">las mudas, a pie</text>
+  </g>
+
+  <!-- la niebla: el borde de todo -->
+  <rect x="10" y="10" width="980" height="700" fill="none" stroke="#f4f4f2" stroke-width="60" filter="url(#bruma)" opacity="0.9"/>
+
+  <!-- título, rosa y leyenda -->
+  <g fill="#2e2a22">
+    <text x="40" y="52" font-size="24" font-weight="bold">TERRAHONDA</text>
+    <text x="40" y="72" font-size="12" font-style="italic">Parte III · crecidas 2 a 4 · quién va adónde después de la Noche</text>
+  </g>
+  <g transform="translate(915 600)" fill="#2e2a22" font-size="12">
+    <path d="M0 -34 L7 0 L0 34 L-7 0 Z" fill="#2e2a22"/>
+    <path d="M-34 0 L0 -6 L34 0 L0 6 Z" fill="#7a7266"/>
+    <text x="-4" y="-40">N</text>
+  </g>
+  <g transform="translate(12 92)" font-size="9.5" fill="#2e2a22">
+    <rect x="0" y="0" width="150" height="214" fill="#ece6d4" stroke="#5c5442" opacity="0.95"/>
+    <circle cx="12" cy="14" r="4.5"/><text x="24" y="18">capital de Silla</text>
+    <path d="M7 28 l10 10 M17 28 l-10 10" stroke="#6b1f1a" stroke-width="2"/><text x="24" y="37" fill="#6b1f1a">hecho del libro 1</text>
+    <line x1="4" y1="52" x2="20" y2="52" stroke="#8b2e16" stroke-width="3"/><text x="24" y="55">Vantre y la Fragua (c4)</text>
+    <line x1="4" y1="68" x2="20" y2="68" stroke="#8b2e16" stroke-width="1.6" stroke-dasharray="5 3"/><text x="24" y="71">el señuelo (c4)</text>
+    <line x1="4" y1="86" x2="20" y2="86" stroke="#3d4f80" stroke-width="2.4" stroke-dasharray="3 3"/><text x="24" y="89">las mudas (c2-c4)</text>
+    <line x1="4" y1="104" x2="20" y2="104" stroke="#a0561a" stroke-width="2.4" stroke-dasharray="9 5"/><text x="24" y="107">la mesa: bueyes, río y</text>
+    <text x="24" y="119">la nao La Remedios (c3)</text>
+    <line x1="4" y1="134" x2="20" y2="134" stroke="#2f6f4f" stroke-width="1.6" stroke-dasharray="2 4"/><text x="24" y="137">Néstor por mar (c2)</text>
+    <line x1="4" y1="152" x2="20" y2="152" stroke="#5d7f97" stroke-width="3"/><text x="24" y="155">río</text>
+    <text x="6" y="176" font-style="italic">Sin escala. Borde blanco:</text>
+    <text x="6" y="188" font-style="italic">la niebla. Mula Muerta, el</text>
+    <text x="6" y="200" font-style="italic">Codo y El Totumo: no canon.</text>
+  </g>
+</svg>

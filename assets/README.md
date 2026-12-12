@@ -5,8 +5,8 @@ escribe.
 
 | Subcarpeta | Qué va |
 |---|---|
-| `mapas/` | Terrahonda, los cuatro reinos, los Vados, la Ciudad Alta. Y el mapa vertical de la Cornisa, que no es un mapa sino un corte |
-| `genealogias/` | árboles de las cuatro casas. Con veinte años de trono vacío, hacen falta |
+| `mapas/` | Hechos: `terrahonda-sillas.svg` (las doce Sillas), `los-tres-mundos.svg` (el corte vertical: Cornisa, niebla, Pensantes), `ciudad-alta.svg`, `parte-3-movimientos.svg` (quién va adónde en las crecidas 2–4), `siete-cruces.svg` (el valle y la compuerta, caps. 31–33). Faltan: Vado Quieto de cerca |
+| `genealogias/` | `casas-libro-1.svg`: los siete árboles del libro 1 (Grieta, Arce, Duarte, Candela, Vantre, Pólder y las comadres), dibujados desde `src/shared/personajes/genealogias.md` |
 | `moodboard/` | fotos de referencia: paisajes, arquitectura, caras, texturas |
 | `referencias/` | recortes, artículos, imágenes de quipus, gárgolas, minas |
 

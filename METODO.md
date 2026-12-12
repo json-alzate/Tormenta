@@ -56,10 +56,9 @@ Ejemplo, con Vantre:
 
 - ❌ «Quiere unificar Terrahonda.» Ambición de mapa. No genera ninguna escena.
 - 🟡 «Quiere demostrar que es el mejor.» Mejor, pero abstracto.
-- ✅ «Quiere que Duarte, que lo humilló cuando eran rehenes en la misma corte, admita en
-  voz alta que perdió.» Genera decisiones malas, genera escenas, genera un final —puede
-  ganar la guerra y perder igual, porque Duarte nunca dice nada— y de paso explica por qué
-  ese hombre enferma cuando hay paz.
+- ✅ «Quiere doce Sentados que se levanten a la primera orden, sin discutir.» Genera decisiones
+  malas, genera escenas y un final: lo consigue y se queda rodeado de gente que dice sí, es decir,
+  otra Mesa. (Ejemplo actualizado 2026-10-22; el de los rehenes está descartado.)
 
 **Test final, sobre los cuatro juntos**: si dos reyes pudieran conseguir lo que quieren a
 la vez, no hay guerra, hay un malentendido. Ajustar hasta que los cuatro deseos no quepan

@@ -1,9 +1,9 @@
 # TORMENTA
 
-Saga de novelas. Cuatro reyes con alma de ajedrecistas se hacen la guerra en un mundo
-que, sin que ellos lo sepan, es solo la planta baja de otro. Arriba viven los Aleros.
-Abajo de la niebla, los Pensantes. Y en los márgenes, las brujas mudas siguen pagando
-una deuda que empezó hace siglos y que el siglo XX terminó de cobrar.
+Saga de novelas. Trescientos años de paz susurrada por las comadres se acaban en una noche de
+ruido, y cuatro poderosos con alma de ajedrecistas se coronan y se hacen la guerra. Terrahonda
+está dentro de una niebla, entre los Aleros (arriba) y los Pensantes (abajo), y no lo sabe. Las
+comadres, mudas, acabarán firmando una deuda que el siglo XX terminará de cobrar.
 
 ---
 
@@ -22,7 +22,6 @@ Tormenta/
 │   │   ├── reglas-y-costes.md      qué puede la magia y qué cuesta
 │   │   ├── voces-y-pov.md          quién narra y en qué persona
 │   │   ├── estilo.md               la mezcla Martin + García Márquez + King
-│   │   ├── la-escuela-del-agua.md  la filosofía Bruce Lee de los protagonistas
 │   │   └── linea-roja-siglo-xx.md  cómo se toca la historia real (delicado)
 │   │
 │   ├── shared/                la biblia: se consulta a diario, crece cada semana

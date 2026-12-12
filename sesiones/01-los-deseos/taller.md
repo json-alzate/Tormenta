@@ -4,6 +4,10 @@ fecha:
 estado: 🔥 cocina
 ---
 
+> **Superada (2026-10-21):** los deseos de los cuatro ya están cerrados en
+> `src/libros/libro-01-nubes-negras/_trabajo/datos-fijos.md`. Esta sesión queda como archivo de
+> trabajo; donde choque, gana datos-fijos.
+
 # Taller — Sesión 1: Los deseos
 
 > Escribe mal. Importa que sea verdad, no que esté bien escrito. No borres tu primera
@@ -18,46 +22,47 @@ estado: 🔥 cocina
 ## Ejercicio 0 — Los verbos del jugador
 
 **Vantre / Kasparov:**
-1.
-2.
-3.
-4.
-5.
+1. provocar
+2. acorralar
+3. acelerar
+4. exigir
+5. desgastar
 
 **Duarte / Petrosian:**
-1.
-2.
-3.
-4.
-5.
+1. anticiparse
+2. ceder
+3. vigilar
+4. enfriar
+5. callar
 
 **Candela / Tal:**
-1.
-2.
-3.
-4.
-5.
+1. seducir
+2. regalar
+3. arriesgar
+4. deslumbrar
+5. improvisar
 
 **La Mansa / Capablanca:**
-1.
-2.
-3.
-4.
-5.
+1. esperar
+2. simplificar
+3. acumular
+4. desestimar
+5. aburrir
 
 ---
 
-## Ejercicio 1 — La humillación fundacional
+## Ejercicio 1 — La primera grieta
 
-*(Cinco líneas cada una. Todos tienen unos doce años. Quien humilla es otro de los cuatro.)*
+*(Cinco líneas cada una, una por par. Nadie odia a nadie: uno actúa según su proyecto y
+eso cuesta algo pequeño y concreto en la relación.)*
 
-**Vantre:**
+**Vantre – Duarte:**
 
-**Duarte:**
+**Vantre – Candela:**
 
-**Candela:**
+**Duarte – La Mansa:**
 
-**La Mansa:**
+**Candela – La Mansa:**
 
 ---
 

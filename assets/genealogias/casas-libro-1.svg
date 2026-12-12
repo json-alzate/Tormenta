@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Árboles genealógicos del libro 1 (esquema de trabajo, frente E, 2026-10-23).
+     Fuente: src/shared/personajes/genealogias.md (que a su vez sale de datos-fijos y de los caps.).
+     Edades en la crecida 1. † = muerto. Línea discontinua = vínculo sin sangre (comadre, amante,
+     mayordomo). Caja punteada = inventado para cerrar el árbol (⚠️ en genealogias.md).
+     Si genealogias.md cambia, este SVG va detrás: no es fuente. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1250" width="1200" height="1250" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="1200" height="1250" fill="#c9cdd0"/>
+  <style>
+    .panel { fill: #d9d4c4; stroke: #6b6250; stroke-width: 1.5; }
+    .casa { font-size: 17px; font-weight: bold; fill: #2e2a22; }
+    .lugar { font-size: 11px; font-style: italic; fill: #5b574e; }
+    .nodo { fill: #efe9d8; stroke: #4a4234; stroke-width: 1.2; }
+    .pov { fill: #f0d98a; stroke: #4a4234; stroke-width: 2; }
+    .muerto { fill: #b7ad97; stroke: #4a4234; stroke-width: 1.2; }
+    .inventado { fill: #efe9d8; stroke: #4a4234; stroke-width: 1.2; stroke-dasharray: 3 3; }
+    .nom { font-size: 13px; font-weight: bold; fill: #1e1b15; text-anchor: middle; }
+    .dato { font-size: 10px; fill: #2e2a22; text-anchor: middle; }
+    .nota { font-size: 10px; font-style: italic; fill: #3d382e; }
+    .sangre { stroke: #2e2a22; stroke-width: 1.6; fill: none; }
+    .lazo { stroke: #6b6250; stroke-width: 1.3; stroke-dasharray: 5 4; fill: none; }
+  </style>
+
+  <text x="600" y="38" font-size="24" text-anchor="middle" fill="#1e1b15">Las casas del libro 1</text>
+  <text x="600" y="58" font-size="12" font-style="italic" text-anchor="middle" fill="#5b574e">edades en la crecida 1 · † muerto · en amarillo, los que llevan capítulo · discontinua: lazo sin sangre</text>
+
+  <!-- ============ 1. CASA GRIETA ============ -->
+  <rect class="panel" x="20" y="75" width="370" height="370" rx="6"/>
+  <text class="casa" x="35" y="100">Casa Grieta</text>
+  <text class="lugar" x="35" y="116">Ciudad Alta · seis Cabeceras seguidos</text>
+
+  <rect class="inventado" x="95" y="130" width="220" height="34" rx="4"/>
+  <text class="dato" x="205" y="145">cinco Cabeceras Grieta anteriores</text>
+  <text class="dato" x="205" y="158">(el primero trajo la tabla)</text>
+  <line class="sangre" x1="205" y1="164" x2="205" y2="185"/>
+
+  <rect class="muerto" x="35" y="185" width="150" height="58" rx="4"/>
+  <text class="nom" x="110" y="204">Eustaquio Grieta</text>
+  <text class="dato" x="110" y="218">Cabecera</text>
+  <text class="dato" x="110" y="232">† c1, última noche del agua</text>
+
+  <rect class="muerto" x="225" y="185" width="150" height="58" rx="4"/>
+  <text class="nom" x="300" y="204">Clemencia</text>
+  <text class="dato" x="300" y="218">† cayó de la torre del reloj</text>
+  <text class="dato" x="300" y="232">(Otón tenía 6)</text>
+
+  <line class="sangre" x1="185" y1="214" x2="225" y2="214"/>
+  <line class="sangre" x1="205" y1="214" x2="205" y2="290"/>
+
+  <rect class="pov" x="120" y="290" width="170" height="50" rx="4"/>
+  <text class="nom" x="205" y="310">Otón Grieta, 30</text>
+  <text class="dato" x="205" y="326">«el Rey sin Mesa»</text>
+
+  <line class="lazo" x1="205" y1="340" x2="205" y2="370"/>
+  <rect class="pov" x="110" y="370" width="190" height="50" rx="4"/>
+  <text class="nom" x="205" y="390">la lectora, Eulalia, 38</text>
+  <text class="dato" x="205" y="406">amantes desde hace 5 crecidas</text>
+  <text class="nota" x="35" y="437">el nombre de Clemencia no se vuelve a decir en la casa</text>
+
+  <!-- ============ 2. CASA ARCE ============ -->
+  <rect class="panel" x="415" y="75" width="370" height="370" rx="6"/>
+  <text class="casa" x="430" y="100">Casa Arce</text>
+  <text class="lugar" x="430" y="116">el Sur · la hacienda</text>
+
+  <rect class="muerto" x="440" y="135" width="160" height="58" rx="4"/>
+  <text class="nom" x="520" y="154">Doña Casilda Arce</text>
+  <text class="dato" x="520" y="168">hacendada · † antes del libro</text>
+  <text class="dato" x="520" y="182">el cencerro sin badajo (cap. 24)</text>
+
+  <rect class="inventado" x="630" y="142" width="135" height="44" rx="4"/>
+  <text class="dato" x="697" y="160">marido sin nombre</text>
+  <text class="dato" x="697" y="174">no cuenta en la casa</text>
+  <line class="sangre" x1="600" y1="164" x2="630" y2="164"/>
+  <line class="sangre" x1="615" y1="164" x2="615" y2="235"/>
+
+  <rect class="pov" x="510" y="235" width="210" height="58" rx="4"/>
+  <text class="nom" x="615" y="254">Leocadia Arce, 31</text>
+  <text class="dato" x="615" y="268">«la Mansa» · Silla a los 19</text>
+  <text class="dato" x="615" y="282">sin casar · lee las bocas</text>
+
+  <line class="lazo" x1="560" y1="293" x2="510" y2="330"/>
+  <line class="lazo" x1="670" y1="293" x2="710" y2="330"/>
+  <rect class="nodo" x="430" y="330" width="150" height="40" rx="4"/>
+  <text class="nom" x="505" y="347">Nana Remigia</text>
+  <text class="dato" x="505" y="361">comadre</text>
+  <rect class="nodo" x="630" y="330" width="145" height="40" rx="4"/>
+  <text class="nom" x="702" y="347">Florencio Mures</text>
+  <text class="dato" x="702" y="361">mayordomo · el guayabo</text>
+  <text class="nota" x="430" y="397">«a las mujeres de esta casa se nos habla de noche»</text>
+  <text class="nota" x="430" y="414">vacas: la Bendita (de la madre) → … → la Remolona</text>
+
+  <!-- ============ 3. CASA DUARTE ============ -->
+  <rect class="panel" x="810" y="75" width="370" height="370" rx="6"/>
+  <text class="casa" x="825" y="100">Casa Duarte</text>
+  <text class="lugar" x="825" y="116">los Vados · Vado Quieto</text>
+
+  <rect class="pov" x="830" y="135" width="160" height="58" rx="4"/>
+  <text class="nom" x="910" y="154">Ismael Duarte, 52</text>
+  <text class="dato" x="910" y="168">«el Sordo»</text>
+  <text class="dato" x="910" y="182">Maestre de Aguas</text>
+
+  <rect class="muerto" x="1020" y="142" width="145" height="44" rx="4"/>
+  <text class="nom" x="1092" y="160">Casimira</text>
+  <text class="dato" x="1092" y="174">† de fiebre (Néstor, 9)</text>
+  <line class="sangre" x1="990" y1="164" x2="1020" y2="164"/>
+  <line class="sangre" x1="1005" y1="164" x2="1005" y2="235"/>
+
+  <rect class="pov" x="905" y="235" width="200" height="58" rx="4"/>
+  <text class="nom" x="1005" y="254">Néstor Duarte, 20</text>
+  <text class="dato" x="1005" y="268">a Puerto Candela a los 17</text>
+  <text class="dato" x="1005" y="282">† c8, Siete Cruces (cap. 33)</text>
+
+  <line class="lazo" x1="1005" y1="293" x2="1005" y2="320"/>
+  <rect class="nodo" x="915" y="320" width="180" height="40" rx="4"/>
+  <text class="nom" x="1005" y="337">Ignacia Palomeque</text>
+  <text class="dato" x="1005" y="351">tamborera · amante</text>
+
+  <line class="lazo" x1="870" y1="193" x2="870" y2="380"/>
+  <rect class="nodo" x="825" y="380" width="175" height="44" rx="4"/>
+  <text class="nom" x="912" y="398">Doña Tomasa</text>
+  <text class="dato" x="912" y="412">comadre · sacó a Néstor, su nodriza</text>
+
+  <!-- ============ 4. CASA CANDELA ============ -->
+  <rect class="panel" x="20" y="465" width="370" height="370" rx="6"/>
+  <text class="casa" x="35" y="490">Casa Candela</text>
+  <text class="lugar" x="35" y="506">la Costa · contrabandistas, luego Almirantes</text>
+
+  <rect class="muerto" x="105" y="525" width="200" height="58" rx="4"/>
+  <text class="nom" x="205" y="544">Cosme Candela</text>
+  <text class="dato" x="205" y="558">† se pega un tiro en el despacho</text>
+  <text class="dato" x="205" y="572">(Baltasar tenía 9)</text>
+  <line class="sangre" x1="205" y1="583" x2="205" y2="620"/>
+
+  <rect class="pov" x="105" y="620" width="200" height="58" rx="4"/>
+  <text class="nom" x="205" y="639">Baltasar Candela, 44</text>
+  <text class="dato" x="205" y="653">Almirante-Cónsul</text>
+  <text class="dato" x="205" y="667">casa endeudada</text>
+
+  <line class="lazo" x1="140" y1="678" x2="110" y2="710"/>
+  <line class="lazo" x1="270" y1="678" x2="300" y2="710"/>
+  <rect class="nodo" x="35" y="710" width="160" height="58" rx="4"/>
+  <text class="nom" x="115" y="728">tres mujeres</text>
+  <text class="dato" x="115" y="742">la de los Toneles · la de la Caña</text>
+  <text class="dato" x="115" y="756">la de las Cruces (cap. 14)</text>
+  <rect class="muerto" x="215" y="710" width="160" height="58" rx="4"/>
+  <text class="nom" x="295" y="728">Doña Remedios</text>
+  <text class="dato" x="295" y="742">comadre · † 4 crecidas antes</text>
+  <text class="dato" x="295" y="756">selló la botella al 3.er día</text>
+  <rect class="inventado" x="35" y="780" width="160" height="30" rx="4"/>
+  <text class="dato" x="115" y="799">hijos: ninguno reconocido</text>
+
+  <!-- ============ 5. VANTRE ============ -->
+  <rect class="panel" x="415" y="465" width="370" height="370" rx="6"/>
+  <text class="casa" x="430" y="490">Vantre</text>
+  <text class="lugar" x="430" y="506">el Norte · sin casa</text>
+
+  <rect class="muerto" x="500" y="525" width="200" height="58" rx="4"/>
+  <text class="nom" x="600" y="544">el padre, capataz de mina</text>
+  <text class="dato" x="600" y="558">† derrumbe del tercer nivel</text>
+  <text class="dato" x="600" y="572">104 muertos (Aurelio tenía 7)</text>
+  <line class="sangre" x1="600" y1="583" x2="600" y2="620"/>
+
+  <rect class="pov" x="500" y="620" width="200" height="58" rx="4"/>
+  <text class="nom" x="600" y="639">Aurelio Vantre, 41</text>
+  <text class="dato" x="600" y="653">Mariscal del Norte</text>
+  <text class="dato" x="600" y="667">dos matrimonios, sin hijos</text>
+
+  <line class="lazo" x1="600" y1="678" x2="600" y2="715"/>
+  <rect class="nodo" x="500" y="715" width="200" height="58" rx="4"/>
+  <text class="nom" x="600" y="734">Doña Rosalba</text>
+  <text class="dato" x="600" y="748">comadre · cocinera del cuartel</text>
+  <text class="dato" x="600" y="762">muda en el cuarto nivel (cap. 21)</text>
+
+  <!-- ============ 6. LAS PÓLDER ============ -->
+  <rect class="panel" x="810" y="465" width="370" height="370" rx="6"/>
+  <text class="casa" x="825" y="490">Las Pólder</text>
+  <text class="lugar" x="825" y="506">Cuenca, Hollín · tres hermanas, tres amos</text>
+
+  <rect class="nodo" x="840" y="525" width="170" height="44" rx="4"/>
+  <text class="nom" x="925" y="543">Don Ladislao Pólder</text>
+  <text class="dato" x="925" y="557">maestro de escuela; las crió él</text>
+  <rect class="inventado" x="1035" y="530" width="130" height="34" rx="4"/>
+  <text class="dato" x="1100" y="551">la madre, † pronto</text>
+  <line class="sangre" x1="1010" y1="547" x2="1035" y2="547"/>
+  <line class="sangre" x1="1022" y1="547" x2="1022" y2="610"/>
+  <line class="sangre" x1="890" y1="610" x2="1130" y2="610"/>
+  <line class="sangre" x1="890" y1="610" x2="890" y2="640"/>
+  <line class="sangre" x1="1010" y1="610" x2="1010" y2="640"/>
+  <line class="sangre" x1="1130" y1="610" x2="1130" y2="640"/>
+
+  <rect class="nodo" x="825" y="640" width="112" height="72" rx="4"/>
+  <text class="nom" x="881" y="660">Susana, 35</text>
+  <text class="dato" x="881" y="676">cuentas de</text>
+  <text class="dato" x="881" y="690">los Vados</text>
+  <text class="dato" x="881" y="704">(Duarte)</text>
+  <rect class="nodo" x="947" y="640" width="112" height="72" rx="4"/>
+  <text class="nom" x="1003" y="660">Soledad, 33</text>
+  <text class="dato" x="1003" y="676">almirante</text>
+  <text class="dato" x="1003" y="690">de Candela</text>
+  <rect class="nodo" x="1069" y="640" width="106" height="72" rx="4"/>
+  <text class="nom" x="1122" y="660">Judit, 31</text>
+  <text class="dato" x="1122" y="676">mariscal</text>
+  <text class="dato" x="1122" y="690">de Vantre;</text>
+  <text class="dato" x="1122" y="704">pasa al Sordo</text>
+  <text class="nota" x="825" y="745">Judit cambia de bando en el cap. 27.</text>
+  <text class="nota" x="825" y="762">Soledad lleva a Néstor por mar hasta la boca</text>
+  <text class="nota" x="825" y="778">del delta (cap. 14).</text>
+
+  <!-- ============ 7. LAS COMADRES ============ -->
+  <rect class="panel" x="20" y="855" width="1160" height="375" rx="6"/>
+  <text class="casa" x="35" y="880">Las comadres</text>
+  <text class="lugar" x="35" y="896">la Casa de las Hijas, Ciudad Alta · no son familia de sangre, pero se heredan como si lo fueran; a todas se las llama «hija»</text>
+
+  <rect class="nodo" x="470" y="915" width="260" height="58" rx="4"/>
+  <text class="nom" x="600" y="934">Zenobia Salgado, 79</text>
+  <text class="dato" x="600" y="948">Madrina Mayor · el dedal</text>
+  <text class="dato" x="600" y="962">comadre de Hilario Ocampo (Cabecera desde c1)</text>
+
+  <line class="lazo" x1="600" y1="973" x2="600" y2="1000"/>
+  <line class="lazo" x1="190" y1="1000" x2="1010" y2="1000"/>
+  <line class="lazo" x1="190" y1="1000" x2="190" y2="1025"/>
+  <line class="lazo" x1="600" y1="1000" x2="600" y2="1025"/>
+  <line class="lazo" x1="1010" y1="1000" x2="1010" y2="1025"/>
+
+  <rect class="pov" x="80" y="1025" width="220" height="58" rx="4"/>
+  <text class="nom" x="190" y="1044">la lectora (Eulalia)</text>
+  <text class="dato" x="190" y="1058">criada allí desde los 4</text>
+  <text class="dato" x="190" y="1072">«la del Grieta» · muda desde la Noche</text>
+
+  <rect class="nodo" x="440" y="1025" width="320" height="58" rx="4"/>
+  <text class="nom" x="600" y="1044">las comadres de las doce Sillas</text>
+  <text class="dato" x="600" y="1058">Tomasa (Duarte) · Remigia (Arce) · Rosalba (Vantre)</text>
+  <text class="dato" x="600" y="1072">Ambrosia (Sierra Verde) · … · Remedios (Candela) †</text>
+
+  <rect class="nodo" x="900" y="1025" width="220" height="58" rx="4"/>
+  <text class="nom" x="1010" y="1044">Tulia, 7 (8 en la Noche)</text>
+  <text class="dato" x="1010" y="1058">aprendiz · la única con voz tras la Noche</text>
+  <text class="dato" x="1010" y="1072">la boca de la Madrina (cap. 24)</text>
+
+  <rect class="nodo" x="80" y="1115" width="300" height="44" rx="4"/>
+  <text class="dato" x="230" y="1133">fuera de la red: Clotilde Arrubla</text>
+  <text class="dato" x="230" y="1147">la muda del mercado (muda antes de la Noche)</text>
+
+  <text class="nota" x="440" y="1120">Tras la Noche (cap. 24): sesenta mudas al sur, con Rufina Mosquera y Ña Petrona,</text>
+  <text class="nota" x="440" y="1136">la partera de El Totumo. Hablan con las señas de las parteras; la Mansa las alquila</text>
+  <text class="nota" x="440" y="1152">como «orejas».</text>
+</svg>

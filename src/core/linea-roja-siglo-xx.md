@@ -45,20 +45,21 @@ no por una explicación de un personaje.
 
 | Momento | Lo que ve el lector |
 |---|---|
-| Libro 1 | Una muda en un mercado. Nada más. |
-| Libro 2 | POV de bruja en primera persona. Vive en Terrahonda. Cuenta. |
+| Libro 1 | Las comadres gobiernan y pierden la voz en la Noche; las mudas en los mercados. Nada del siglo XX. El Arrendajo no aparece. |
+| Libro 2 | Eulalia sigue en 1.ª persona, muda; las mudas se organizan; Tulia aprende a ser boca ajena. |
 | Libro 3 | Un capítulo de bruja con **objetos que no encajan**: un vidrio que se enciende solo, un ruido de motor. El lector cree que es un error o un sueño. |
-| Libro 4 | Se confirma: hay brujas en otra parte, y esa parte tiene calles y radios. Aparece el Arrendajo. |
-| Libro 5 | La cosecha. El siglo XX como página de un libro de contabilidad. |
+| Libro 4 | Se confirma: hay brujas en otra parte, y esa parte tiene calles y radios. El Arrendajo, de rumor. |
+| Libro 5 | ⚠️ por decidir. |
+| Libro 6 | **El Pacto** con el Arrendajo: devuelve la voz a las comadres. Es el origen de la Deuda que cobra el siglo XX. |
 
 ## Preguntas que esto abre (y hay que decidir — bloque C)
 
-1. ¿Terrahonda y la Tierra son **el mismo mundo en distintos siglos**, o mundos paralelos?
+1. ~~¿Terrahonda y la Tierra son el mismo mundo en distintos siglos, o mundos paralelos?~~
+   **Cerrada 2026-10-21: Terrahonda es nuestro pasado.**
    - *Opción fuerte*: el mismo mundo. Terrahonda es nuestro pasado (o nuestro futuro).
      La Cornisa y la Niebla siguen ahí, arriba, sobre nuestras ciudades, y por eso las
      catedrales tienen gárgolas que miran hacia arriba. **Recomendada: escalofrío gratis.**
 2. ¿La deuda se puede pagar, o el mecanismo es infinito por diseño?
-3. ¿Quién es el Arrendajo? Candidatos: un Pensante que aprendió a subir; el último rey de
-   Terrahonda; la primera bruja; nadie —un contrato que se administra solo.
+3. ¿Quién es el Arrendajo? Candidatos: un Pensante que aprendió a subir; la primera bruja; nadie —un contrato que se administra solo.
 4. ¿La cosecha de almas alimenta a los Pensantes? Si sí, los dos sistemas mágicos son uno
    y la saga cierra sola. *(Preferida.)*

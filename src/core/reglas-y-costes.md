@@ -1,6 +1,6 @@
 ---
 estado: propuesta
-revisado: 2026-08-14
+revisado: 2026-10-22 (frente F: informe 01)
 ---
 
 # Reglas y Costes — el contrato con el lector
@@ -17,7 +17,8 @@ revisado: 2026-08-14
 | **Nudo de los Aleros** | memoria perfecta, contratos, historia | magia, en el sentido humano | tiempo: un nudo largo lleva años | se lee con los dedos; un nudo mojado miente |
 | **Partida mental (Pensantes)** | construir infiernos con tu propia memoria | inventar recuerdos que no tienes; tocar tu cuerpo; mentir sobre lo que sí viviste | conocerte los expone a ti | solo funciona si hay atención mutua: si dejas de mirar, se corta |
 | **Voz arrendada** | persuadir multitudes; el oyente cree que la idea es suya | ordenar contra la voluntad; funcionar por escrito; funcionar a solas | almas entregadas, con interés compuesto | debe pasar por una boca ajena; solo amplifica lo que ya se quería decir |
-| **Magia de bruja (antes del Silencio)** | clima, curación, fuego, cerraduras, partos | resurrección, saber el futuro | agotamiento físico, día por hechizo | **hay que decirlo en voz alta.** Por eso ya no existe |
+| **Palabra de comadre (el consejo, la cola)** | persuadir a un oído: empujar lo que ya iba medio dicho; el que lo oye cree que lo pensó él. Partos, curas, cerraduras. El clima, solo cantando en coro | inventar un deseo que no existe; funcionar por escrito; funcionar contra un sordo o con cera en los oídos | el canto en voz alta las deja roncas: no es su oficio | **se pierde bajo ruido ajeno**: la Noche del Estruendo (libro 1) las deja mudas hasta el Pacto (libro 6) |
+| **La tabla** (de los Grieta) | «lo único que ellas no oyen»; ciertas secuencias dan el sueño de la pared (llave a la Cornisa) | que nadie entienda qué es | vértigo, uñas rotas | de noche es peor; nadie sabe más |
 
 ## Principios que nunca se rompen
 
@@ -40,6 +41,6 @@ sin que se entienda, y una vez sin que importe. Solo a la tercera puede salvar a
 
 Tres cuentas atrás corriendo a la vez. Sirven para saber qué está en juego en cada libro:
 
-1. **La Niebla sube.** Plazo: generaciones —pero se está acelerando.
-2. **La deuda crece.** Interés compuesto: llega un punto en que ninguna cosecha alcanza.
-3. **El trono lleva veinte años vacío.** Los cuatro reyes envejecen, y sus hijos son peores.
+1. **Las comadres sin voz** desde la Noche del Estruendo (libro 1) hasta el Pacto (libro 6). Mientras, las mudas se organizan y Tulia aprende a ser boca ajena.
+2. **La niebla y la Tapa**: aguantan hasta que los Aleros la rompan (libro 4). La niebla **no sube**.
+3. **Cuatro coronas y la gran guerra** (desde el final del libro 1). Los cuatro envejecen y sus hijos son peores. La deuda del Pacto la cobra otro siglo.

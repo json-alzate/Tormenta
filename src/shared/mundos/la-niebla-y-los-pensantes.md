@@ -1,27 +1,32 @@
 ---
 estado: propuesta
-revisado: 2026-08-14
+revisado: 2026-10-22 (frente F: informe 01 y nota del autor)
 ---
+
+> **Nota del autor (aplicada 2026-10-22):** «no me gusta eso de que los Pensantes no tienen manos;
+> los Pensantes no habitan la niebla, viven debajo; la niebla es una frontera entre los mundos de
+> los Aleros y los Pensantes; no es ningún reloj de arena, solo está ahí y nadie sabe por qué».
 
 # La Niebla y los Pensantes
 
-> «Los Aleros pelean con las manos. Los Pensantes no tienen manos.»
+> «Los Aleros pelean con las manos. Los Pensantes no las necesitan.»
 
 ## La Niebla
 
-Un océano vertical de niebla que ocupa todo lo que hay debajo de la Cornisa y que **sube**.
+Un océano vertical de niebla entre la Cornisa (arriba) y el mundo de los Pensantes (abajo).
+**No sube**: está ahí y nadie sabe por qué. Terrahonda está **dentro** de ella y no lo sabe.
 No es vapor: es densa, tibia, y **no tiene sonido dentro**. Los objetos que caen en ella
 no se oyen llegar nunca.
 
-Función narrativa: es la frontera, el reloj de arena de la saga (sube = queda menos
-tiempo) y el velo que impide que los tres mundos se toquen antes de tiempo.
+Función narrativa: es la frontera y el velo que impide que los tres mundos se toquen antes de
+tiempo. No es un reloj: en el libro 4 los Aleros la rompen.
 
 **Conexión con Terrahonda**: la niebla de los Vados y la niebla de abajo *parecen* la
 misma. Puede que lo sean. Esa ambigüedad se cultiva desde el libro 1 y se resuelve tarde.
 
 ## Los Pensantes
 
-Habitan la Niebla. Nadie los ha visto y las descripciones no coinciden entre sí, porque
+Viven **debajo** de la niebla. Nadie los ha visto y las descripciones no coinciden entre sí, porque
 **nunca se ven con los ojos**: se ven con la imaginación, y cada quien pone la suya.
 El lector solo tendrá descripciones contradictorias hasta el libro 4. Ninguna es la
 verdadera; todas lo son.
@@ -53,6 +58,18 @@ con **reglas** para que no sea magia arbitraria.
    siervo voluntario, y son muchos), o **ganar mal** —ganar usando sus armas, y salir
    siendo uno de ellos por dentro. La tercera es la que le importa a esta novela.
 
+### El nombre verdadero
+
+En Terrahonda esto se llama **la partida**, sin más. Pero tiene un nombre más viejo —
+**el Chaturanga**— y ese nombre sí puede aparecer desde el libro 1: alguien encuentra un
+libro o un fragmento viejo que lo menciona, y ni ese personaje ni el lector entienden
+todavía de qué habla. Es un misterio casi trivial, de los que no se resuelven en el
+momento — no se conecta con la niebla, los Pensantes ni la partida hasta mucho más
+adelante. Ver `glosario.md` y la tabla de dosificación en `premisa.md`.
+
+Es el mismo nombre, sin que nadie en la novela lo sepa nunca, que terminará gastado y
+irreconocible siglos después en otro mundo, para un juego de mesa sin infierno dentro.
+
 ### Cómo se escribe una partida mental
 
 - Nunca describir la mecánica desde fuera. Se narra **desde dentro del infierno**, como
@@ -62,13 +79,9 @@ con **reglas** para que no sea magia arbitraria.
   del cigarro.»*
 - Un capítulo así puede ser el mejor capítulo de un libro. Máximo **uno por libro**.
 
-## Por qué suben
+## ~~Por qué suben~~ (retirado 2026-10-22)
 
-Hipótesis en juego (elegir en bloque B, o dejar en disputa a propósito):
-
-- **A.** La Niebla no sube: la Cornisa se hunde, y los Aleros mienten para no cundir el pánico.
-- **B.** Los Pensantes huyen de algo que está más abajo. Hay un cuarto piso. *(Puerta abierta para libros 5-6.)*
-- **C.** Los Pensantes suben porque los están llamando: cada humano que se encarama abre
-  un agujero. Los protagonistas son la causa del apocalipsis que quieren evitar.
-- **D.** El Arrendajo les debe algo, o les paga con la cosecha del siglo XX. Conecta los
-  dos sistemas mágicos en uno solo. **Preferida: C + D combinadas.**
+La niebla no sube y los Pensantes no suben: la pregunta deja de existir. Las hipótesis viejas
+(A–D) quedan en el historial de git. Lo que se conserva: **B** (hay algo más abajo, puerta para
+los libros 5–6) y **D** (el Arrendajo y la cosecha del siglo XX conectan los dos sistemas), como
+posibilidades sin decidir.

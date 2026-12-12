@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Los tres mundos (esquema de trabajo, frente E, 2026-10-22).
+     Fuente: src/core/hilo-conductor.md y src/shared/mundos/*.md.
+     Desde Terrahonda: arriba los Aleros, abajo los Pensantes. Desde la Cornisa y desde abajo,
+     Terrahonda no existe: solo hay niebla. La niebla no sube. Mundos de espíritus, no planetas. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <linearGradient id="niebla" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9ebec" stop-opacity="0.2"/>
+      <stop offset="0.25" stop-color="#e9ebec" stop-opacity="0.95"/>
+      <stop offset="0.75" stop-color="#e9ebec" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#e9ebec" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="abajo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b5566"/>
+      <stop offset="1" stop-color="#26232c"/>
+    </linearGradient>
+    <filter id="borroso"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+
+  <rect width="800" height="900" fill="#cfd2d4"/>
+
+  <!-- 1. la Cornisa -->
+  <rect x="0" y="0" width="800" height="250" fill="#b8b2a6"/>
+  <g fill="#8d8476" stroke="#5c5442" stroke-width="1.5">
+    <path d="M60 0 L60 120 L130 120 L130 150 L95 150 L95 250 L40 250 L40 0 Z"/>
+    <path d="M300 0 L320 90 L390 90 L380 120 L340 120 L350 250 L280 250 L290 0 Z"/>
+    <path d="M600 0 L610 60 L700 60 L690 95 L640 95 L660 180 L720 180 L715 210 L650 210 L660 250 L590 250 L585 0 Z"/>
+  </g>
+  <!-- un Alero en una repisa: dos luces amarillas -->
+  <g transform="translate(395 82)">
+    <ellipse cx="0" cy="0" rx="20" ry="11" fill="#6f675a"/>
+    <circle cx="-6" cy="-3" r="2.6" fill="#f2c94c"/><circle cx="4" cy="-3" r="2.6" fill="#f2c94c"/>
+  </g>
+  <g transform="translate(705 52)">
+    <ellipse cx="0" cy="0" rx="16" ry="9" fill="#6f675a"/>
+    <circle cx="-5" cy="-2" r="2.2" fill="#f2c94c"/><circle cx="3" cy="-2" r="2.2" fill="#f2c94c"/>
+  </g>
+  <text x="420" y="160" font-size="24" font-weight="bold" fill="#2e2a22">la Cornisa</text>
+  <text x="420" y="182" font-size="13" fill="#2e2a22">los Aleros · paredes sin suelo · la fuerza</text>
+  <text x="420" y="200" font-size="11.5" font-style="italic" fill="#2e2a22">no saben de Terrahonda; abajo solo ven niebla</text>
+
+  <!-- 2. la niebla, con Terrahonda dentro -->
+  <rect x="0" y="230" width="800" height="400" fill="url(#niebla)"/>
+  <!-- Terrahonda: un continente pequeño dentro de la niebla, bajo la Tapa -->
+  <g>
+    <path d="M150 455 Q200 400 300 410 Q380 380 470 400 Q580 395 640 440 Q690 480 640 510 Q560 540 450 530 Q330 545 240 525 Q160 510 150 455 Z"
+          fill="#d8cfb4" stroke="#5c5442" stroke-width="2"/>
+    <!-- la Tapa: el cielo siempre cubierto -->
+    <path d="M120 395 Q400 330 680 395" fill="none" stroke="#9aa0a4" stroke-width="10" filter="url(#borroso)"/>
+    <text x="400" y="372" font-size="11.5" font-style="italic" text-anchor="middle" fill="#4b4f52">la Tapa: «ya nadie se acuerda de cómo eran las estrellas»</text>
+    <!-- gárgolas mirando arriba -->
+    <g fill="#5c5442">
+      <path d="M300 410 l6 -14 l6 14 Z"/><path d="M470 400 l6 -14 l6 14 Z"/><path d="M560 408 l6 -14 l6 14 Z"/>
+    </g>
+    <text x="400" y="465" font-size="24" font-weight="bold" text-anchor="middle" fill="#2e2a22">Terrahonda</text>
+    <text x="400" y="487" font-size="13" text-anchor="middle" fill="#2e2a22">las doce Sillas · las comadres · la palabra</text>
+    <text x="400" y="505" font-size="11.5" font-style="italic" text-anchor="middle" fill="#2e2a22">está dentro de la niebla y no lo sabe</text>
+  </g>
+  <text x="30" y="300" font-size="15" font-style="italic" fill="#555b5f">la niebla</text>
+  <text x="30" y="318" font-size="11" fill="#555b5f">frontera entre los de arriba y los de abajo · no sube</text>
+  <text x="30" y="600" font-size="11" fill="#555b5f">en los Vados parece viva</text>
+
+  <!-- 3. abajo: los Pensantes -->
+  <rect x="0" y="630" width="800" height="270" fill="url(#abajo)"/>
+  <g fill="none" stroke="#8a8399" stroke-width="1" opacity="0.7">
+    <path d="M100 700 q40 -30 80 0 t80 0"/>
+    <path d="M420 740 q50 -40 100 0 t100 0"/>
+    <path d="M220 800 q30 -20 60 0 t60 0 t60 0"/>
+  </g>
+  <!-- la tabla subiendo desde abajo -->
+  <g transform="translate(560 690)">
+    <rect x="0" y="0" width="64" height="64" fill="#3b3644" stroke="#bdb6cc"/>
+    <g fill="#bdb6cc">
+      <rect x="0" y="0" width="16" height="16"/><rect x="32" y="0" width="16" height="16"/>
+      <rect x="16" y="16" width="16" height="16"/><rect x="48" y="16" width="16" height="16"/>
+      <rect x="0" y="32" width="16" height="16"/><rect x="32" y="32" width="16" height="16"/>
+      <rect x="16" y="48" width="16" height="16"/><rect x="48" y="48" width="16" height="16"/>
+    </g>
+    <path d="M32 -8 L32 -60" stroke="#bdb6cc" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="76" y="24" font-size="11" fill="#d8d3e2">la tabla vino de abajo</text>
+    <text x="76" y="40" font-size="11" fill="#d8d3e2">(nadie lo sabe)</text>
+  </g>
+  <text x="60" y="860" font-size="24" font-weight="bold" fill="#e6e1ee">los Pensantes</text>
+  <text x="60" y="882" font-size="13" fill="#e6e1ee">viven debajo de la niebla · la mente: la partida</text>
+
+  <!-- flechas de lo que cruza -->
+  <g stroke="#6b1f1a" stroke-width="1.6" fill="none">
+    <path d="M250 405 C230 330 200 280 150 220"/>
+  </g>
+  <text x="120" y="262" font-size="11" fill="#6b1f1a" transform="rotate(-50 120 262)">encaramarse</text>
+  <text x="680" y="560" font-size="10.5" fill="#6b1f1a" text-anchor="end">libro 4: los Aleros rompen la niebla y caen abajo</text>
+</svg>

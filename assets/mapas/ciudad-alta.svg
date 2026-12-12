@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- La Ciudad Alta (esquema de trabajo, frente E, 2026-10-22). Plano sin escala.
+     Fijado por los caps. 0, 1, 2, 6, 12 y 15: el Palacio de la Mesa con su torre, su patio de
+     22 gárgolas (21 cuando Otón era niño), el salón de doce ventanas a la plaza y la puerta chica;
+     la casa Grieta con la torre del reloj (41 escalones), pegada al palacio por arriba; la cuesta
+     de los Plateros (cerería: la cuadra de los miércoles) da a la de los Cordeleros (muro ciego y
+     torno de la Casa de las Hijas) y esta al patio de atrás de la casa Grieta; la cuesta de los
+     Curtidores; el archivo de la Orden, bajo el salón. Ubicaciones relativas inventadas aquí. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="800" height="640" fill="#c9cdd0"/>
+  <!-- el risco: curvas de nivel -->
+  <g fill="none" stroke="#8f8a7e" stroke-width="1">
+    <path d="M40 600 C180 560 300 590 420 560 C560 525 680 560 770 520"/>
+    <path d="M70 520 C200 470 320 500 430 460 C560 420 660 450 740 410"/>
+    <path d="M110 430 C230 380 330 410 440 370 C540 335 630 350 700 320"/>
+    <path d="M160 340 C260 300 350 320 450 285 C530 260 600 270 650 240"/>
+    <path d="M220 250 C300 220 380 235 460 205 C520 185 570 190 600 170"/>
+  </g>
+  <text x="30" y="625" font-size="11" font-style="italic" fill="#5b574e">la ciudad baja · el risco</text>
+
+  <!-- plaza del palacio -->
+  <ellipse cx="400" cy="300" rx="85" ry="38" fill="#d9d2bd" stroke="#6b6250"/>
+  <text x="400" y="304" font-size="12" text-anchor="middle" fill="#2e2a22">la plaza</text>
+
+  <!-- Palacio de la Mesa -->
+  <g>
+    <rect x="300" y="140" width="200" height="110" fill="#b7ad97" stroke="#4a4234" stroke-width="2"/>
+    <rect x="345" y="165" width="110" height="60" fill="#a39880" stroke="#4a4234"/>
+    <text x="400" y="190" font-size="11" text-anchor="middle" fill="#1e1b15">salón de la Mesa</text>
+    <text x="400" y="204" font-size="9.5" text-anchor="middle" fill="#1e1b15">13 platos · el rectángulo claro (c3+)</text>
+    <text x="400" y="217" font-size="9" font-style="italic" text-anchor="middle" fill="#1e1b15">debajo: el archivo de la Orden</text>
+    <!-- doce ventanas a la plaza -->
+    <g fill="#f0d98a">
+      <rect x="312" y="244" width="6" height="6"/><rect x="327" y="244" width="6" height="6"/><rect x="342" y="244" width="6" height="6"/>
+      <rect x="357" y="244" width="6" height="6"/><rect x="372" y="244" width="6" height="6"/><rect x="387" y="244" width="6" height="6"/>
+      <rect x="402" y="244" width="6" height="6"/><rect x="417" y="244" width="6" height="6"/><rect x="432" y="244" width="6" height="6"/>
+      <rect x="447" y="244" width="6" height="6"/><rect x="462" y="244" width="6" height="6"/><rect x="477" y="244" width="6" height="6"/>
+    </g>
+    <!-- patio y torre del palacio (la ronda de Casiano) -->
+    <rect x="465" y="150" width="28" height="28" fill="#8d8270" stroke="#4a4234"/>
+    <text x="508" y="160" font-size="9.5" fill="#1e1b15">torre del palacio</text>
+    <text x="508" y="172" font-size="9" font-style="italic" fill="#1e1b15">esquina norte: la gárgola de cuello de ave</text>
+    <rect x="300" y="250" width="18" height="10" fill="#4a4234"/>
+    <text x="236" y="272" font-size="9.5" fill="#1e1b15">puerta chica</text>
+    <text x="300" y="132" font-size="12" font-weight="bold" fill="#1e1b15">Palacio de la Mesa</text>
+    <text x="300" y="118" font-size="9.5" font-style="italic" fill="#1e1b15">cuarto de los platos · patio de 22 gárgolas · aljibe seco de la guardia</text>
+  </g>
+
+  <!-- casa Grieta, arriba, con la torre del reloj -->
+  <g>
+    <rect x="180" y="70" width="110" height="70" fill="#c3b79c" stroke="#4a4234" stroke-width="2"/>
+    <circle cx="200" cy="88" r="13" fill="#8d8270" stroke="#4a4234"/>
+    <text x="218" y="64" font-size="12" font-weight="bold" fill="#1e1b15">casa Grieta</text>
+    <text x="186" y="112" font-size="9" fill="#1e1b15">torre del reloj</text>
+    <text x="186" y="124" font-size="8.5" font-style="italic" fill="#1e1b15">41 escalones · la almena clara</text>
+    <text x="186" y="134" font-size="8.5" font-style="italic" fill="#1e1b15">estudio: la tabla</text>
+  </g>
+
+  <!-- cuestas -->
+  <g fill="none" stroke="#5c5442" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <path d="M200 140 C170 200 140 260 120 330"/>  <!-- Cordeleros -->
+    <path d="M120 330 C150 390 210 430 260 480"/>  <!-- Plateros -->
+    <path d="M480 260 C540 320 600 380 640 460"/>  <!-- Curtidores -->
+    <path d="M400 338 C400 400 410 470 420 560"/>  <!-- cuesta mayor -->
+  </g>
+  <g font-size="10.5" fill="#2e2a22">
+    <text x="70" y="230" transform="rotate(-62 70 230)">cuesta de los Cordeleros</text>
+    <text x="128" y="372" transform="rotate(40 128 372)">cuesta de los Plateros</text>
+    <text x="560" y="345" transform="rotate(48 560 345)">cuesta de los Curtidores</text>
+    <text x="412" y="470" transform="rotate(84 412 470)">la cuesta</text>
+  </g>
+
+  <!-- Casa de las Hijas y cerería -->
+  <g>
+    <rect x="128" y="222" width="46" height="34" fill="#b9b0a0" stroke="#4a4234"/>
+    <circle cx="151" cy="256" r="3" fill="#4a4234"/>
+    <text x="180" y="236" font-size="11" font-weight="bold" fill="#1e1b15">Casa de las Hijas</text>
+    <text x="180" y="249" font-size="9" font-style="italic" fill="#1e1b15">muro ciego · el torno</text>
+    <rect x="206" y="440" width="34" height="22" fill="#d0b98b" stroke="#4a4234"/>
+    <text x="246" y="452" font-size="11" font-weight="bold" fill="#1e1b15">la cerería</text>
+    <text x="246" y="465" font-size="9" font-style="italic" fill="#1e1b15">trastienda: la cuadra de los miércoles</text>
+  </g>
+
+  <!-- Orden de la Mesa Puesta -->
+  <rect x="530" y="230" width="44" height="28" fill="#b2a891" stroke="#4a4234"/>
+  <text x="580" y="242" font-size="10.5" fill="#1e1b15">casas de la Orden</text>
+  <text x="580" y="254" font-size="9" font-style="italic" fill="#1e1b15">de la Mesa Puesta</text>
+
+  <!-- título y nota -->
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#2e2a22">LA CIUDAD ALTA</text>
+  <text x="30" y="58" font-size="11" font-style="italic" fill="#2e2a22">sede de la Mesa · sin escala</text>
+  <g transform="translate(560 560)" font-size="10" fill="#2e2a22">
+    <rect x="0" y="0" width="210" height="58" fill="#ece6d4" stroke="#5c5442" opacity="0.92"/>
+    <text x="8" y="16">Todas las gárgolas miran arriba.</text>
+    <text x="8" y="31">Ninguna tiene los ojos tallados.</text>
+    <text x="8" y="46" font-style="italic">De noche no se cuentan.</text>
+  </g>
+  <g transform="translate(740 90)" fill="#2e2a22" font-size="11">
+    <path d="M0 -24 L5 0 L0 24 L-5 0 Z"/><text x="-4" y="-28">N</text>
+  </g>
+</svg>

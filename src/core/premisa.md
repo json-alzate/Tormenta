@@ -1,33 +1,27 @@
 ---
 estado: propuesta
-revisado: 2026-08-14
+revisado: 2026-10-22 (frente F: informe 01, filas premisa.md)
 ---
 
 # Premisa
 
 ## La frase de una línea
 
-Cuatro reyes que juegan la guerra como una partida de ajedrez descubren que ellos son
-las piezas, y que el tablero tiene tres pisos.
+Un hombre que no duerme descubre que sus ideas no son suyas, deja sin voz a las mujeres que
+susurraban a los que mandan, y el mundo que ellas sostenían se cae en cuatro coronas.
 
 ## El párrafo
 
-En Terrahonda, cuatro reyes se disputan un trono vacío desde hace veinte años. Cada uno
-hace la guerra como juega: uno ataca sin descanso, otro no ataca jamás y gana igual, otro
-regala ejércitos para conseguir una posición hermosa, y el cuarto parece no hacer nada
-hasta que ya lo ganó todo. Mientras se desangran, unos pocos hombres y mujeres empiezan
-a **encaramarse**: cierran los ojos y despiertan en el cuerpo de una criatura de ojos
-amarillos que vive en las cornisas de un mundo suspendido sobre el nuestro. Allá arriba,
-los Aleros defienden la cornisa de una niebla que sube. En la niebla viven los Pensantes,
-que no muerden: entran. Un Pensante puede hacerte vivir treinta años de infierno en el
-tiempo que tardas en parpadear, y devolverte roto y agradecido.
-
-Y debajo de todo eso hay una deuda. Hace siglos, las brujas de Terrahonda perdieron la
-voz —les fue arrancada, no olvidada— y para recuperarla firmaron con una figura que se
-hace llamar el Arrendajo. El pago es en almas. El Arrendajo no mata a nadie: presta la
-voz a quien sabe qué hacer con ella, y luego cobra la cosecha. Eso explica por qué en
-otro mundo, en otro siglo, un hombre pudo pararse frente a millones y ser obedecido solo
-por hablar.
+En Terrahonda llevan trescientos años de paz: la Concordia, doce Sillas y un Cabecera, y detrás
+de cada asiento una comadre que habla bajito de noche. Lo que se dice bajito se oye hondo: el
+que lo oye cree que lo pensó él. Cuando muere el Cabecera, su hijo Otón Grieta, insomne y
+demasiado listo, nota el eco en las ideas de todos, y con cuatro de los Sentados organiza la
+**Noche del Estruendo**: una noche de ruido en todo el continente que deja mudas a las comadres.
+Sin consejo, los poderosos descubren que piensan más despacio y peor. Vacío, guerras pequeñas,
+cuatro coronas, y la gran guerra. Por encima de las cornisas hay ojos amarillos que algunos ven
+si miran arriba en mal momento; por debajo de todo, una tabla de sesenta y cuatro casillas que
+nadie sabe de dónde vino. En el libro 1 las comadres pierden la voz; en el 6 la recuperan con
+un pacto cuya cosecha cobrará otro siglo.
 
 ## La promesa al lector
 
@@ -36,8 +30,8 @@ por hablar.
 - **Un mundo que respira mito**: lo imposible se cuenta con la misma cara de palo que el
   precio del maíz. (García Márquez)
 - **Miedo íntimo**: el horror no es el monstruo, es lo que el monstruo sabe de ti. (King)
-- **Una pregunta de fondo**: ¿se puede ganar una partida sin convertirse en jugador?
-  Los protagonistas responden con el agua: sin forma, sin estilo, sin trono.
+- **Una pregunta de fondo**: *¿quién habla cuando hablas?* Algo ajeno puede vivir en ti y
+  sentirse tuyo.
 
 ## Dosificación de la fantasía
 
@@ -46,14 +40,16 @@ después señal ambigua, después testigo poco fiable, y solo entonces el hecho.
 
 | Libro | Cuatro Reyes | Los Aleros | Los Pensantes | Las Brujas |
 |---|---|---|---|---|
-| 1 | 85% del texto | rumor, un sueño, ojos amarillos en una tormenta | nada, solo la niebla como clima | una vieja muda en un mercado |
-| 2 | 60% | primer encaramamiento completo, sin explicación | primer contacto: un hombre vuelve cambiado | primer POV de bruja (1ª persona) |
-| 3 | 45% | sociedad y política de la cornisa | una partida mental completa "en escena" | la deuda se nombra por primera vez |
-| 4 | 35% | los tres mundos se tocan | los Pensantes tienen razones, y son buenas | el Arrendajo aparece |
-| 5+ | converge | — | — | el siglo XX se revela como cobro |
+| 1 | 85% del texto | rumor, el sueño de la pared, dos luces amarillas en una cornisa | la niebla viva de los Vados, la tabla y un libro viejo con la palabra "Chaturanga" — curiosidad de anticuario, no se resuelve | las comadres gobiernan en secreto (1.ª persona desde el cap. 2); la Noche; las mudas en los mercados |
+| 2 | 60% | primer encaramamiento completo, sin explicación | primer contacto: un hombre vuelve cambiado | las mudas se organizan; Tulia, la única voz |
+| 3 | 45% | sociedad y política de la cornisa | una partida mental completa "en escena" | Tulia, boca ajena; la deuda se rumorea |
+| 4 | 35% | los tres mundos se tocan | los Pensantes tienen razones, y son buenas | el Arrendajo, de rumor a voz |
+| 5+ | converge | — | — | L6: el Pacto devuelve la voz; su cosecha la cobra otro siglo |
 
 **Prohibido en el libro 1**: explicar el sistema mágico, usar la palabra "Pensante" en
-boca de un personaje de Terrahonda, mostrar al Arrendajo, mencionar el siglo XX.
+boca de un personaje de Terrahonda, mostrar al Arrendajo, mencionar el siglo XX, o
+conectar la palabra "Chaturanga" con la niebla, los Pensantes o la partida mental —
+aparece, pero como curiosidad de anticuario, sin que nadie en la escena sospeche nada.
 
 ## Lo que NO es esta novela
 

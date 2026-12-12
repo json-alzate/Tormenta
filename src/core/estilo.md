@@ -36,11 +36,11 @@ escena**. No se alternan por capítulos: conviven en la misma página.
 
 ## Cómo suena la mezcla (muestra de trabajo)
 
-> Llovió sobre Yunque durante todo el mes en que murió el rey, y en la mina la gente
+> Llovió sobre Yunque durante todo el mes en que murió el Cabecera, y en la mina la gente
 > siguió sacando hierro con el agua a la rodilla porque nadie había dado la orden de
 > parar, y porque el hierro era lo único que ese pueblo sabía hacer con sus manos. Aurelio
 > Vantre bajó al tercer nivel el día del entierro. No lloró. Contó las vigas —eran
-> ciento cuatro, siempre habían sido ciento cuatro— y pensó en la única cosa que le
+> ciento cuatro, una por muerto— y pensó en la única cosa que le
 > quitaba el sueño desde que tenía siete crecidas: *cuánta gente cabe entre aquí y el sur*.
 > Arriba, en la superficie, las gárgolas del templo viejo tenían la boca llena de agua.
 > Todas miraban al cielo. Todas la escupían.

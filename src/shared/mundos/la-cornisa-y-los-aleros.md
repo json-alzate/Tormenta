@@ -1,7 +1,12 @@
 ---
 estado: propuesta
-revisado: 2026-08-14
+revisado: 2026-10-22 (frente F: informe 01)
 ---
+
+TODO (autor): revisar la conexión de los humanos con los Aleros, y la relación de los humanos con este mundo.
+> ~~No lo de que planean con membranas en las patas, parecerían ardillas~~ **Hecho 2026-10-22:**
+> fuera las membranas. Lo de la conexión sigue abierto; lo fijado para el libro 1: se entra
+> mirando arriba en mal momento, rozando la muerte, o con ciertas secuencias de la tabla.
 
 # Los Aleros — las criaturas de las alturas
 
@@ -18,16 +23,15 @@ mismos con otra palabra que ningún humano puede pronunciar; los humanos encaram
 
 ## Dónde viven: **la Cornisa**
 
-Un mundo suspendido. No es "el cielo" ni "otro planeta": es la **misma geografía de
-Terrahonda vista desde arriba y vuelta del revés**. Donde en Terrahonda hay una montaña,
-en la Cornisa hay un abismo; donde hay un río, hay una franja de vacío. Se vive en las
-paredes verticales, en repisas, salientes y cuevas colgadas.
+Un mundo de espíritus, no un planeta ni «el cielo». **Desde la Cornisa, Terrahonda no existe:**
+los Aleros no saben de ella. Se vive en las paredes verticales, en repisas, salientes y cuevas
+colgadas.
 
-**No hay suelo.** Hacia abajo, a una distancia que nadie ha medido, está **la Niebla**,
-y la Niebla sube. Un dedo por generación, dicen los viejos. Los jóvenes dicen que más.
+**No hay suelo.** Hacia abajo, a una distancia que nadie ha medido, está **la niebla**. Está
+ahí y nadie sabe por qué. **No sube.** (Terrahonda está dentro de ella.)
 
-Toda la cultura de los Aleros se deduce de estas dos cosas: *no hay suelo* y *la niebla
-sube*.
+Toda la cultura de los Aleros se deduce de estas dos cosas: *no hay suelo* y *abajo hay algo que
+no se ve*.
 
 ## Cultura, deducida de la vertical
 
@@ -40,14 +44,15 @@ sube*.
 - **El caparazón es la casa y el escudo**, y se talla. Un Alero adulto lleva su biografía
   grabada en la espalda, donde él no puede verla y todos los demás sí. *Los otros saben
   quién eres mejor que tú.* Ese es el tema del pueblo entero.
-- **La guerra de la Cornisa** es contra la Niebla, es defensiva y es eterna. Hay órdenes
+- **La guerra de la Cornisa** es defensiva y es eterna. ⚠️ Contra qué, si la niebla no sube:
+  por decidir (pregunta 8 del informe 01; no toca al libro 1). Hay órdenes
   de centinelas en las repisas bajas —los que aguantan el borde— y son a la vez héroes y
   parias, porque el que baja vuelve con cosas en la cabeza.
 
 ## Lo que hacen bien
 
-Lentos en línea recta, imposibles de matar en una pared. Trepan, se sueltan, planean con
-membranas entre las patas. Pueden quedarse inmóviles días —de ahí la confusión con la
+Lentos en línea recta, imposibles de matar en una pared. Trepan, se sueltan y se agarran
+con cuatro dedos de piedra; no planean. Pueden quedarse inmóviles días —de ahí la confusión con la
 piedra— y luego moverse tan rápido que el ojo humano solo ve el después.
 
 Las gárgolas de piedra de la Ciudad Alta y de todos los templos viejos de Terrahonda

@@ -1,5 +1,5 @@
 # Ideas sueltas
-
+TODO: por revisar esoto, hay cosas qu eno cuadran y no me gustan
 > Sin orden, sin filtro. Todo lo que aparezca y no tenga casa todavía.
 
 ## Imágenes que quiero que estén en algún lado
@@ -19,10 +19,8 @@
 - Los Aleros llevan su biografía tallada en el caparazón, donde ellos no pueden verla.
   ¿Qué pasa con uno que se talla a sí mismo? ¿Es el crimen peor de esa cultura?
 - Un Alero que ha tenido a un humano dentro toda su vida y cree que es su alma.
-- La Orden del Trono Vacío tiene el archivo con todo, y ya nadie sabe leer la escritura.
+- La Orden de la Mesa Puesta tiene el archivo con todo, y ya nadie sabe leer la escritura.
   El personaje que aprenda a leer nudos con los dedos abre la saga entera.
-- Los cuatro reyes crecieron juntos como rehenes en la corte del rey viejo. Se conocen las
-  aperturas de memoria. *(Muy fuerte. Llevar al bloque A.6.)*
 - La cuadra (juego de azar) se juega en todo el continente. ¿Y si la cuadra es una versión
   degradada de algo que enseñaron los Aleros?
 - El "casi morir" que habilita el encaramarse: ¿qué pasa con un pueblo entero que casi se

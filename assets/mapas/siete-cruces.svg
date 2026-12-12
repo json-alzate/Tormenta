@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- El Valle de las Siete Cruces y la compuerta de las Tres Marías (libro 1, caps. 31-33).
+     Frente E, 2026-10-23 (relevo 3). Esquema sin escala, sacado de la prosa: valle entre dos lomas
+     que se juntan hacia el norte; río a la rodilla en la seca; siete cruces a distancias desiguales;
+     compuerta en la loma que cierra el valle por el norte; desembarco en la boca del Mediano (sur).
+     Cruces numeradas desde la compuerta (1.ª al norte, 7.ª en la boca), como en los caps. 32-33;
+     corregido por el relevo 5 tras la lectura ciega (antes iban al revés).
+     Posiciones relativas inventadas y coherentes con el texto; no canon. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 860" width="700" height="860" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3f6680"/></marker>
+    <marker id="fv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8b2e16"/></marker>
+    <pattern id="olas" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 7 Q5 2 10 7 T20 7" fill="none" stroke="#9fb3c2" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="700" height="860" fill="#c9cdd0"/>
+  <!-- mar (sur) -->
+  <rect x="0" y="760" width="700" height="100" fill="#aebfcc"/>
+  <rect x="0" y="760" width="700" height="100" fill="url(#olas)" opacity="0.6"/>
+  <!-- lomas -->
+  <path d="M0 60 L250 70 L250 110 C240 200 220 300 200 420 C180 520 160 640 120 760 L0 760 Z" fill="#a69a7a" stroke="#5c5442"/>
+  <path d="M700 60 L420 70 L420 110 C440 300 480 520 600 760 L700 760 Z" fill="#a69a7a" stroke="#5c5442"/>
+  <text x="40" y="400" font-size="13" fill="#2e2a22" transform="rotate(-80 40 400)">loma de poniente</text>
+  <text x="640" y="300" font-size="13" fill="#2e2a22" transform="rotate(80 640 300)">loma de levante</text>
+  <!-- loma norte con la compuerta -->
+  <path d="M250 70 C290 40 380 40 420 70 L420 110 L250 110 Z" fill="#8f8466" stroke="#5c5442"/>
+  <!-- valle -->
+  <path d="M250 110 L420 110 C440 300 480 520 600 760 L120 760 C160 640 180 520 200 420 C220 300 240 200 250 110 Z" fill="#b8c49a" stroke="#5c5442" stroke-width="0.8"/>
+  <!-- río -->
+  <path d="M335 110 C330 220 360 300 340 400 C320 500 350 600 360 760" fill="none" stroke="#5d7f97" stroke-width="4"/>
+  <!-- compuerta -->
+  <rect x="318" y="96" width="34" height="16" fill="#5c3b1e" stroke="#2e2a22"/>
+  <rect x="362" y="58" width="26" height="20" fill="#7a6a55" stroke="#2e2a22"/>
+  <circle cx="375" cy="68" r="3" fill="#f2d16b"/>
+  <text x="396" y="62" font-size="11" fill="#2e2a22">casa del guarda</text>
+  <text x="396" y="76" font-size="10" fill="#6b1f1a" font-style="italic">un farol, toda la noche</text>
+  <text x="200" y="100" font-size="11" fill="#2e2a22">compuerta de las Tres Marías</text>
+  <text x="200" y="40" font-size="12" fill="#2e2a22" font-weight="bold">loma de las Tres Marías</text>
+  <text x="430" y="40" font-size="10" fill="#2e2a22" font-style="italic">(el cuerno que no sonó)</text>
+  <!-- ola -->
+  <path d="M345 125 L345 240" stroke="#3f6680" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#fl)"/>
+  <text x="352" y="180" font-size="10" fill="#3f6680" font-style="italic">el agua, «Abrió»</text>
+  <!-- cruces -->
+  <g stroke="#3a3328" stroke-width="2.5" fill="none">
+    <path d="M300 210 v-22 M292 196 h16"/><path d="M300 380 v-22 M292 366 h16"/><path d="M455 530 v-22 M447 516 h16"/>
+    <path d="M290 560 v-22 M282 546 h16"/><path d="M370 615 v-22 M362 601 h16"/><path d="M345 655 v-22 M337 641 h16"/>
+    <path d="M330 700 v-22 M322 686 h16"/>
+  </g>
+  <g font-size="10" fill="#2e2a22">
+    <text x="270" y="216">1.ª</text><text x="270" y="386">2.ª</text><text x="463" y="534">3.ª</text><text x="236" y="566">4.ª</text>
+    <text x="378" y="619">5.ª</text><text x="353" y="659">6.ª</text><text x="338" y="706">7.ª, la de la boca</text>
+  </g>
+  <!-- compañía de Cornejo en la tercera cruz y fuegos en la orilla de levante -->
+  <g fill="#e07a2e">
+    <circle cx="405" cy="480" r="4"/><circle cx="418" cy="500" r="4"/><circle cx="410" cy="520" r="4"/><circle cx="425" cy="540" r="4"/>
+    <circle cx="415" cy="560" r="4"/><circle cx="430" cy="580" r="4"/><circle cx="420" cy="600" r="4"/><circle cx="435" cy="640" r="4"/>
+  </g>
+  <text x="445" y="668" font-size="10" fill="#7a3d10">← ocho fuegos</text>
+  <rect x="438" y="536" width="40" height="11" fill="none" stroke="#2e5a2a" stroke-width="1.5"/>
+  <text x="486" y="546" font-size="10" fill="#2e5a2a">compañía de Cornejo (420)</text>
+  <!-- piedra del tambor y rancho -->
+  <circle cx="500" cy="580" r="5" fill="#2e2a22"/>
+  <text x="510" y="584" font-size="10" fill="#2e2a22">la piedra del tambor</text>
+  <path d="M500 610 l14 -10 l14 10 v12 h-28 z" fill="#c9a96e" stroke="#2e2a22"/>
+  <text x="532" y="622" font-size="10" fill="#2e2a22">rancho (tejado)</text>
+  <path d="M500 580 C540 540 570 480 600 430" stroke="#2e5a2a" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+  <text x="560" y="420" font-size="10" fill="#2e5a2a">doscientos y pico</text>
+  <text x="560" y="433" font-size="10" fill="#2e5a2a">a la cresta</text>
+  <!-- columnas de Vantre -->
+  <g stroke="#8b2e16" stroke-width="2" fill="none" marker-end="url(#fv)">
+    <path d="M260 750 C250 690 250 620 262 560"/><path d="M285 752 C275 690 275 600 285 470"/>
+    <path d="M300 754 C295 680 300 560 310 430"/><path d="M315 756 C315 680 320 560 330 470"/>
+  </g>
+  <text x="140" y="720" font-size="10" fill="#8b2e16">nueve mil, de cuatro en fondo,</text>
+  <text x="140" y="733" font-size="10" fill="#8b2e16">por la orilla de poniente</text>
+  <text x="330" y="745" font-size="10" fill="#8b2e16">Vantre: 4.ª columna</text>
+  <!-- boca -->
+  <text x="300" y="800" font-size="13" fill="#2e2a22" font-weight="bold">boca del Mediano</text>
+  <text x="250" y="820" font-size="10" fill="#2e2a22" font-style="italic">64 velas de Candela, entradas esa noche; lanchas de diez</text>
+  <g fill="#f4f1e8" stroke="#5c5442">
+    <path d="M120 830 l10 -14 l2 14 z"/><path d="M160 838 l10 -14 l2 14 z"/><path d="M520 832 l10 -14 l2 14 z"/><path d="M560 840 l10 -14 l2 14 z"/>
+  </g>
+  <!-- título -->
+  <text x="20" y="792" font-size="18" font-weight="bold" fill="#2e2a22">SIETE CRUCES</text>
+  <text x="300" y="852" font-size="9" fill="#2e2a22" font-style="italic">Sin escala. Rayas de crecida en las cruces: más arriba que un jinete.</text>
+</svg>

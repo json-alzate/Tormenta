@@ -5,6 +5,10 @@ bloque: A.3 (y de rebote A.6)
 duracion estimada: 90-120 min
 ---
 
+> **Superada (2026-10-21):** los deseos de los cuatro ya están cerrados en
+> `src/libros/libro-01-nubes-negras/_trabajo/datos-fijos.md`. Esta sesión queda como archivo de
+> trabajo; donde choque, gana datos-fijos.
+
 # Sesión 1 — Los deseos
 
 ## La pregunta
@@ -55,27 +59,38 @@ cada rey, y cuando no sepas qué haría uno, vuelves a su lista.
 
 ---
 
-### Ejercicio 1 — La humillación fundacional · 25 min
+### Ejercicio 1 — La primera grieta · 25 min
 
-Asume por un rato que los cuatro crecieron juntos como rehenes en la corte del rey viejo
-(es la hipótesis A.6, y si el ejercicio funciona, deja de ser hipótesis).
+~~Asume que los cuatro crecieron juntos, formados por el mismo maestro~~ (descartado
+2026-10-21: no se criaron juntos; se conocen por cartas y por el estilo. Lee lo que sigue con esa
+corrección), y que ya
+llevaban dentro al jugador en que se iban a convertir. No hubo rehenes ni villano: hubo un
+maestro que los quiso a los cuatro y los repartió por el mapa cuando terminó su tiempo con
+ellos. Nada de odio íntimo como motor — eso queda descartado, ver `notas/descartes.md`.
 
-Escribe **cuatro microescenas de cinco líneas**. En cada una, uno de los cuatro es
-humillado, traicionado o descubierto por **otro de los cuatro**, cuando todos tenían unos
-doce años.
+Escribe **cuatro microescenas de cinco líneas**, una por par que vaya a chocar más
+adelante (usa tu intuición ahora; puedes revisar con la matriz del ejercicio 7 después).
+En cada una, dos de ellos —todavía formándose, o recién repartidos— se dan cuenta por
+primera vez de que quieren cosas distintas. Uno de los dos actúa según su proyecto y no
+según el cariño, y eso cuesta algo pequeño y concreto.
 
 **Reglas:**
-- Que sea **pequeño y concreto**. Nada épico, nada de sangre. Una comida, un juego, una
-  puerta, un apodo, algo que se rompió.
-- Que haya **testigos**. La humillación sin público no marca a nadie.
-- Nadie es el villano de su propia escena.
+- **Nadie odia a nadie en la escena.** Si hay dolor, es el de ver que el otro también
+  tiene razón, y aun así elige distinto.
+- La grieta es **de proyecto o de idea, no de orgullo herido**. Nada de humillaciones ni
+  de venganza personal.
+- Que quede claro **qué gana** el que actúa por interés, y **qué pierde** exactamente en
+  la relación al hacerlo — aunque sea poco.
 
-**Ejemplo de la forma:** *A los once años le hicieron creer durante una semana entera que
-su madre había mandado una carta. La carta la había escrito X, y la leyó en voz alta
-delante de los otros tres el día que se aburrió del juego.*
+**Ejemplo de la forma:** *Vantre le pide a Duarte que le deje pasar tropas por un vado,
+"solo esta vez, entre hermanos". Duarte, que ya sabe qué hace Vantre con cada metro que le
+prestan, dice que sí — y esa noche manda cerrar una compuerta tres leguas más abajo, donde
+Vantre no la va a notar hasta que sea tarde. No hay una sola palabra de reproche entre
+ellos en diez años.*
 
-De aquí sale todo: la herida, el odio íntimo entre pares concretos, y las relaciones entre
-los cuatro de una sola vez.
+De aquí no sale una herida única: sale el **patrón** — la manera concreta en que cada uno
+empieza, mucho antes de la guerra abierta, a tratar al otro como una posición y no como una
+persona. Es el momento en que un jugador deja de ser hermano.
 
 ---
 
